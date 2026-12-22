@@ -1,0 +1,12 @@
+/* Defaults. Every mood overrides these variables; layout never changes per mood. */
+:root {
+  --bg: #0c0f1d; --surface: #151a2e; --ink: #e9e6f2; --muted: #9a9bb8;
+  --accent: #a9b8ff; --accent-2: #d8b7ff; --rule: rgba(255,255,255,.12);
+  --glow: 0 0 48px rgba(169,184,255,.22);
+  --display-font: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --body-font: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --ui-font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --measure: 66ch;
+}
+
+:root { --shadow-c: #000; --blob-o: .3; --fx1: #a9b8ff; --fx2: #d8b7ff; --fx3: #ffffff; --blob1: var(--accent); --blob2: var(--accent-2); --blob3: var(--fx2); }

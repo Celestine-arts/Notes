@@ -1,0 +1,20 @@
+/* mood: Warm Linen | fx: none | vibe: tactile linen notebook, soft taupe ink */
+:root[data-mood="warm-linen"] {
+  color-scheme: light;
+  --bg: #f3ede4; --surface: #faf6f0cc; --ink: #2c251f;
+  --muted: #6d6055;
+  --accent: #7a583f; --accent-2: #b29378;
+  --rule: rgba(44, 37, 31, 0.14);
+  --glow: 0 0 36px rgba(122, 88, 63, 0.12);
+  --fx1: #e3d6c6; --fx2: #cbb59c; --fx3: #f7f2eb;
+  --blob1: #d9c5b0; --blob2: #e5d8c8; --blob3: #efe7dc; --blob-o: 0.36;
+  --shadow-c: rgba(44, 37, 31, 0.22);
+  --bg-grad: linear-gradient(165deg, #f5efe6 0%, #ebe1d2 100%);
+}
+
+:root[data-mood="warm-linen"] #scene-bg {
+  background-image: url('../../assets/backgrounds/bg-warm-linen.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.72;
+}

@@ -1,0 +1,20 @@
+/* mood: Criterion Paper | fx: none | vibe: classic cinema monograph, slate-sepia */
+:root[data-mood="criterion-paper"] {
+  color-scheme: light;
+  --bg: #f5f5f2; --surface: #fcfcfbcc; --ink: #1f2021;
+  --muted: #5e6063;
+  --accent: #343638; --accent-2: #7c7e80;
+  --rule: rgba(31, 32, 33, 0.13);
+  --glow: 0 0 32px rgba(52, 54, 56, 0.09);
+  --fx1: #e4e4df; --fx2: #d6d6d0; --fx3: #fafaf8;
+  --blob1: #dcdcd6; --blob2: #e6e6e1; --blob3: #ededeb; --blob-o: 0.28;
+  --shadow-c: rgba(31, 32, 33, 0.18);
+  --bg-grad: linear-gradient(180deg, #f7f7f5 0%, #ecece7 100%);
+}
+
+:root[data-mood="criterion-paper"] #scene-bg {
+  background-image: url('../../assets/backgrounds/bg-criterion-paper.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.72;
+}

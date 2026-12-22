@@ -1,0 +1,13 @@
+/* mood: Sakura | fx: petals+glints | vibe: cherry blossom drifting */
+:root[data-mood="sakura"] {
+  color-scheme: light;
+  --bg: #fff4f7; --surface: #ffffffb8; --ink: #3a2230;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #c2336b; --accent-2: #e58aa8;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #ffb7c9; --fx2: #ff8fb1; --fx3: #ffd9e3;
+  --blob1: #ff8fb1; --blob2: #e58aa8; --blob3: #ffb7c9; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #fff4f7 0%, color-mix(in srgb, #fff4f7 72%, #ffb7c9) 100%);
+}

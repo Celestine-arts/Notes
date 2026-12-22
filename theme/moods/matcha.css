@@ -1,0 +1,13 @@
+/* mood: Matcha | fx: leaves+motes | vibe: tea garden, soft green */
+:root[data-mood="matcha"] {
+  color-scheme: light;
+  --bg: #f1f5e4; --surface: #ffffffb8; --ink: #2a3320;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #4f7a14; --accent-2: #a8c96a;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #c8e08a; --fx2: #9cbf55; --fx3: #e5f0c4;
+  --blob1: #9cbf55; --blob2: #a8c96a; --blob3: #c8e08a; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #f1f5e4 0%, color-mix(in srgb, #f1f5e4 72%, #c8e08a) 100%);
+}

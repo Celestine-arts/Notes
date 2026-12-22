@@ -1,0 +1,20 @@
+/* mood: Cotton candy | fx: bubbles+glints | vibe: playful pink and sky blue */
+:root[data-mood="cotton"] {
+  color-scheme: light;
+  --bg: #fdf2ff; --surface: #ffffffb8; --ink: #3a1f4a;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #a8309f; --accent-2: #6ec6ff;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #ffb8e8; --fx2: #9fd8ff; --fx3: #e8c9ff;
+  --blob1: #9fd8ff; --blob2: #6ec6ff; --blob3: #ffb8e8; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #fdf2ff 0%, color-mix(in srgb, #fdf2ff 72%, #ffb8e8) 100%);
+}
+
+:root[data-mood="cotton"] #scene-bg {
+  background-image: url('../../assets/backgrounds/bg-cotton.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.52;
+}

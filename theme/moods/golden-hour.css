@@ -1,0 +1,13 @@
+/* mood: Golden hour | fx: motes+glints+birds | vibe: low sun, warm dust */
+:root[data-mood="golden-hour"] {
+  color-scheme: light;
+  --bg: #fff3de; --surface: #ffffffb8; --ink: #3d2a12;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #b5560f; --accent-2: #f2a93b;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #ffd08a; --fx2: #ffb35c; --fx3: #fff0cc;
+  --blob1: #ffb35c; --blob2: #f2a93b; --blob3: #ffd08a; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #fff3de 0%, color-mix(in srgb, #fff3de 72%, #ffd08a) 100%);
+}

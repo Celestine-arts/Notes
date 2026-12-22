@@ -1,0 +1,13 @@
+/* mood: Koi pond | fx: koi+ripples | vibe: still water, slow fish */
+:root[data-mood="koi-pond"] {
+  color-scheme: light;
+  --bg: #eaf6f2; --surface: #ffffffb8; --ink: #153a33;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #0f7a63; --accent-2: #d9692a;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #ff8a4b; --fx2: #fff2e0; --fx3: #7fc9b8;
+  --blob1: #fff2e0; --blob2: #d9692a; --blob3: #ff8a4b; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #eaf6f2 0%, color-mix(in srgb, #eaf6f2 72%, #ff8a4b) 100%);
+}

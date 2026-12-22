@@ -1,0 +1,13 @@
+/* mood: Sunlit meadow | fx: sunbeams+motes+leaves | vibe: shafts of light, warm pollen */
+:root[data-mood="sunlit-meadow"] {
+  color-scheme: light;
+  --bg: #fff8e1; --surface: #ffffffb8; --ink: #3b3012;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #9a5f00; --accent-2: #e8b43a;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #ffe08a; --fx2: #ffd166; --fx3: #fff2c4;
+  --blob1: #ffd166; --blob2: #e8b43a; --blob3: #ffe08a; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #fff8e1 0%, color-mix(in srgb, #fff8e1 72%, #ffe08a) 100%);
+}

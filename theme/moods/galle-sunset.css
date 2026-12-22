@@ -1,0 +1,13 @@
+/* mood: Galle sunset | fx: sunbeams+waves+birds | vibe: low sun over the sea */
+:root[data-mood="galle-sunset"] {
+  color-scheme: light;
+  --bg: #fff0e3; --surface: #ffffffb8; --ink: #40231a;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #c2410c; --accent-2: #f0803c;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #ffb27a; --fx2: #ff8a5c; --fx3: #ffd9a8;
+  --blob1: #ff8a5c; --blob2: #f0803c; --blob3: #ffb27a; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #fff0e3 0%, color-mix(in srgb, #fff0e3 72%, #ffb27a) 100%);
+}

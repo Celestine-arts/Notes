@@ -1,0 +1,3105 @@
+{
+ "moods": [
+  {
+   "id": "celebration",
+   "name": "Celebration",
+   "fx": "confetti+glints",
+   "vibe": "party colours, pure fun",
+   "scheme": "light",
+   "bg": "#fff7fb",
+   "accent": "#8a3fd1",
+   "accent2": "#ff5d8f"
+  },
+  {
+   "id": "cloud",
+   "name": "Cloud nine",
+   "fx": "clouds+birds",
+   "vibe": "white clouds, light wind",
+   "scheme": "light",
+   "bg": "#f3f8fd",
+   "accent": "#2563c4",
+   "accent2": "#7bb2f0"
+  },
+  {
+   "id": "coral",
+   "name": "Coral reef",
+   "fx": "bubbles+waves",
+   "vibe": "warm shallows, rising bubbles",
+   "scheme": "light",
+   "bg": "#fff0ee",
+   "accent": "#d1364f",
+   "accent2": "#ff8a7a"
+  },
+  {
+   "id": "cotton",
+   "name": "Cotton candy",
+   "fx": "bubbles+glints",
+   "vibe": "playful pink and sky blue",
+   "scheme": "light",
+   "bg": "#fdf2ff",
+   "accent": "#a8309f",
+   "accent2": "#6ec6ff"
+  },
+  {
+   "id": "criterion-paper",
+   "name": "Criterion Paper",
+   "fx": "none",
+   "vibe": "classic cinema monograph, slate-sepia",
+   "scheme": "light",
+   "bg": "#f5f5f2",
+   "accent": "#343638",
+   "accent2": "#7c7e80"
+  },
+  {
+   "id": "desert",
+   "name": "Desert",
+   "fx": "motes+glints",
+   "vibe": "warm sand, wind",
+   "scheme": "light",
+   "bg": "#fbf0dc",
+   "accent": "#a84f14",
+   "accent2": "#e9a23b"
+  },
+  {
+   "id": "forest",
+   "name": "Forest",
+   "fx": "leaves+motes",
+   "vibe": "misty canopy, falling leaves",
+   "scheme": "light",
+   "bg": "#e9f2ea",
+   "accent": "#1b7044",
+   "accent2": "#6bbf8a"
+  },
+  {
+   "id": "galle-sunset",
+   "name": "Galle sunset",
+   "fx": "sunbeams+waves+birds",
+   "vibe": "low sun over the sea",
+   "scheme": "light",
+   "bg": "#fff0e3",
+   "accent": "#c2410c",
+   "accent2": "#f0803c"
+  },
+  {
+   "id": "golden-hour",
+   "name": "Golden hour",
+   "fx": "motes+glints+birds",
+   "vibe": "low sun, warm dust",
+   "scheme": "light",
+   "bg": "#fff3de",
+   "accent": "#b5560f",
+   "accent2": "#f2a93b"
+  },
+  {
+   "id": "green-fields",
+   "name": "Green fields",
+   "fx": "leaves+birds",
+   "vibe": "open meadow, spring",
+   "scheme": "light",
+   "bg": "#f0f8e6",
+   "accent": "#36791a",
+   "accent2": "#94c94a"
+  },
+  {
+   "id": "hill-country",
+   "name": "Hill country",
+   "fx": "ridges+fog+birds",
+   "vibe": "misty ridges, tea-green hills",
+   "scheme": "light",
+   "bg": "#edf5ea",
+   "accent": "#2f7d3b",
+   "accent2": "#86b96a"
+  },
+  {
+   "id": "koi-pond",
+   "name": "Koi pond",
+   "fx": "koi+ripples",
+   "vibe": "still water, slow fish",
+   "scheme": "light",
+   "bg": "#eaf6f2",
+   "accent": "#0f7a63",
+   "accent2": "#d9692a"
+  },
+  {
+   "id": "lavender",
+   "name": "Lavender haze",
+   "fx": "clouds+glints",
+   "vibe": "dreamy, hazy, calm",
+   "scheme": "light",
+   "bg": "#f5f0ff",
+   "accent": "#6a42d0",
+   "accent2": "#b79cf2"
+  },
+  {
+   "id": "lemon",
+   "name": "Lemon sorbet",
+   "fx": "bubbles+motes",
+   "vibe": "bright, fizzy, citrus",
+   "scheme": "light",
+   "bg": "#fffbe6",
+   "accent": "#8f6200",
+   "accent2": "#f2c94c"
+  },
+  {
+   "id": "matcha",
+   "name": "Matcha",
+   "fx": "leaves+motes",
+   "vibe": "tea garden, soft green",
+   "scheme": "light",
+   "bg": "#f1f5e4",
+   "accent": "#4f7a14",
+   "accent2": "#a8c96a"
+  },
+  {
+   "id": "mint",
+   "name": "Mint morning",
+   "fx": "bubbles+glints",
+   "vibe": "cool, clean, fresh air",
+   "scheme": "light",
+   "bg": "#eefaf4",
+   "accent": "#0f7a5a",
+   "accent2": "#5fd0a8"
+  },
+  {
+   "id": "monsoon",
+   "name": "Monsoon",
+   "fx": "rain+fog+ripples",
+   "vibe": "grey-green rain, wet air",
+   "scheme": "light",
+   "bg": "#e6efec",
+   "accent": "#1c6e62",
+   "accent2": "#4f8499"
+  },
+  {
+   "id": "morning-mist",
+   "name": "Morning Mist",
+   "fx": "none",
+   "vibe": "cool gallery paper, graphite ink",
+   "scheme": "light",
+   "bg": "#f1f4f6",
+   "accent": "#3d5260",
+   "accent2": "#7e95a3"
+  },
+  {
+   "id": "mountain",
+   "name": "Mountain",
+   "fx": "snow+clouds",
+   "vibe": "alpine air, light snow",
+   "scheme": "light",
+   "bg": "#eef1f7",
+   "accent": "#44589e",
+   "accent2": "#9aa8d6"
+  },
+  {
+   "id": "paper",
+   "name": "Paper and ink",
+   "fx": "motes+glints",
+   "vibe": "sunlit desk, floating dust",
+   "scheme": "light",
+   "bg": "#faf6ee",
+   "accent": "#8a4b2a",
+   "accent2": "#c9a66b"
+  },
+  {
+   "id": "peach",
+   "name": "Peach dawn",
+   "fx": "motes+birds",
+   "vibe": "soft sunrise, warm skin",
+   "scheme": "light",
+   "bg": "#fff1e8",
+   "accent": "#c24a1f",
+   "accent2": "#ffa07a"
+  },
+  {
+   "id": "reading-mode",
+   "name": "Reading Mode",
+   "fx": "none",
+   "vibe": "calm pure grayscale, dark background, zero glare",
+   "scheme": "dark",
+   "bg": "#1c1c1c",
+   "accent": "#a2a2a2",
+   "accent2": "#767676"
+  },
+  {
+   "id": "sakura",
+   "name": "Sakura",
+   "fx": "petals+glints",
+   "vibe": "cherry blossom drifting",
+   "scheme": "light",
+   "bg": "#fff4f7",
+   "accent": "#c2336b",
+   "accent2": "#e58aa8"
+  },
+  {
+   "id": "sea",
+   "name": "Sea",
+   "fx": "waves+bubbles+birds",
+   "vibe": "bright shallows, gulls",
+   "scheme": "light",
+   "bg": "#e9f7fa",
+   "accent": "#0a7289",
+   "accent2": "#3cc7c0"
+  },
+  {
+   "id": "sky",
+   "name": "Sky",
+   "fx": "clouds+birds",
+   "vibe": "open blue day",
+   "scheme": "light",
+   "bg": "#e6f2ff",
+   "accent": "#1f66c4",
+   "accent2": "#62b0ff"
+  },
+  {
+   "id": "studio-cream",
+   "name": "Studio Cream",
+   "fx": "none",
+   "vibe": "warm ivory archival page, crisp charcoal ink",
+   "scheme": "light",
+   "bg": "#f6f2ea",
+   "accent": "#4c4338",
+   "accent2": "#8f8270"
+  },
+  {
+   "id": "sunlit-meadow",
+   "name": "Sunlit meadow",
+   "fx": "sunbeams+motes+leaves",
+   "vibe": "shafts of light, warm pollen",
+   "scheme": "light",
+   "bg": "#fff8e1",
+   "accent": "#9a5f00",
+   "accent2": "#e8b43a"
+  },
+  {
+   "id": "warm-linen",
+   "name": "Warm Linen",
+   "fx": "none",
+   "vibe": "tactile linen notebook, soft taupe ink",
+   "scheme": "light",
+   "bg": "#f3ede4",
+   "accent": "#7a583f",
+   "accent2": "#b29378"
+  },
+  {
+   "id": "waterfall",
+   "name": "Waterfall",
+   "fx": "rain+bubbles",
+   "vibe": "cool spray, running water",
+   "scheme": "light",
+   "bg": "#e7f6f3",
+   "accent": "#0b7d72",
+   "accent2": "#54cdb9"
+  }
+ ],
+ "courses": [
+  {
+   "id": "acting",
+   "title": "Acting, Directing & Cinema",
+   "tagline": "From a quiet studio to screen acting, directing, writing, film business, and audience mastery.",
+   "levels": [
+    {
+     "n": "00",
+     "dir": "00-studio",
+     "title": "Your Studio and Your Quiet Craft",
+     "tagline": "Nobody knows yet. That is exactly why it is yours.",
+     "lessons": [
+      {
+       "n": "01",
+       "file": "01-why-you-do-this-quietly.md",
+       "path": "content/courses/acting/00-studio/lessons/01-why-you-do-this-quietly.md",
+       "title": "Why you do this quietly",
+       "mins": 6,
+       "mood": "sea",
+       "words": 565
+      },
+      {
+       "n": "02",
+       "file": "02-how-you-learn-the-three-passes.md",
+       "path": "content/courses/acting/00-studio/lessons/02-how-you-learn-the-three-passes.md",
+       "title": "How you learn: the Three Passes",
+       "mins": 6,
+       "mood": "forest",
+       "words": 501
+      },
+      {
+       "n": "03",
+       "file": "03-your-5-minute-studio.md",
+       "path": "content/courses/acting/00-studio/lessons/03-your-5-minute-studio.md",
+       "title": "Your 5-minute studio",
+       "mins": 8,
+       "mood": "sky",
+       "words": 504
+      },
+      {
+       "n": "04",
+       "file": "04-how-you-will-read-an-actor-prepares.md",
+       "path": "content/courses/acting/00-studio/lessons/04-how-you-will-read-an-actor-prepares.md",
+       "title": "How you will read An Actor Prepares",
+       "mins": 8,
+       "mood": "desert",
+       "words": 512
+      },
+      {
+       "n": "05",
+       "file": "05-how-you-read-about-films.md",
+       "path": "content/courses/acting/00-studio/lessons/05-how-you-read-about-films.md",
+       "title": "How you read about films",
+       "mins": 8,
+       "mood": "waterfall",
+       "words": 489
+      },
+      {
+       "n": "06",
+       "file": "06-a-worked-three-passes-log.md",
+       "path": "content/courses/acting/00-studio/lessons/06-a-worked-three-passes-log.md",
+       "title": "A worked Three Passes log",
+       "mins": 7,
+       "mood": "",
+       "words": 595
+      },
+      {
+       "n": "07",
+       "file": "07-what-a-good-week-looks-like.md",
+       "path": "content/courses/acting/00-studio/lessons/07-what-a-good-week-looks-like.md",
+       "title": "What a good week looks like",
+       "mins": 6,
+       "mood": "",
+       "words": 517
+      },
+      {
+       "n": "08",
+       "file": "08-what-you-will-know-by-end-of-foundation.md",
+       "path": "content/courses/acting/00-studio/lessons/08-what-you-will-know-by-end-of-foundation.md",
+       "title": "What you will know by the end of your foundation",
+       "mins": 6,
+       "mood": "mountain",
+       "words": 500
+      },
+      {
+       "n": "09",
+       "file": "09-annotated-bibliography-and-research-canon.md",
+       "path": "content/courses/acting/00-studio/lessons/09-annotated-bibliography-and-research-canon.md",
+       "title": "Annotated bibliography and research canon (45 essential books)",
+       "mins": 6,
+       "mood": "",
+       "words": 1154
+      },
+      {
+       "n": "10",
+       "file": "10-assessment-examinations-and-mastery-rubrics.md",
+       "path": "content/courses/acting/00-studio/lessons/10-assessment-examinations-and-mastery-rubrics.md",
+       "title": "Assessment, examinations and mastery rubrics (5-tier system)",
+       "mins": 4,
+       "mood": "",
+       "words": 705
+      },
+      {
+       "n": "11",
+       "file": "11-research-literacy-evidence-and-scene-analysis-method.md",
+       "path": "content/courses/acting/00-studio/lessons/11-research-literacy-evidence-and-scene-analysis-method.md",
+       "title": "Research literacy, evidence vs. theory and scene-analysis method",
+       "mins": 3,
+       "mood": "",
+       "words": 522
+      },
+      {
+       "n": "12",
+       "file": "12-master-terminology-and-distinctions-glossary.md",
+       "path": "content/courses/acting/00-studio/lessons/12-master-terminology-and-distinctions-glossary.md",
+       "title": "Master terminology, distinctions, and research glossary",
+       "mins": 24,
+       "mood": "paper",
+       "words": 891
+      }
+     ],
+     "labs": [
+      {
+       "n": "L01",
+       "file": "01-my-before-tape.md",
+       "path": "content/courses/acting/00-studio/labs/01-my-before-tape.md",
+       "title": "Lab 0A: Your Before Tape",
+       "mins": 20,
+       "mood": "",
+       "words": 102
+      },
+      {
+       "n": "L02",
+       "file": "02-build-my-5-minute-studio.md",
+       "path": "content/courses/acting/00-studio/labs/02-build-my-5-minute-studio.md",
+       "title": "Lab 0B: Build your 5-minute studio",
+       "mins": 30,
+       "mood": "",
+       "words": 88
+      },
+      {
+       "n": "L03",
+       "file": "03-my-review-habit.md",
+       "path": "content/courses/acting/00-studio/labs/03-my-review-habit.md",
+       "title": "Lab 0D: Your review habit",
+       "mins": 15,
+       "mood": "",
+       "words": 76
+      },
+      {
+       "n": "L04",
+       "file": "04-start-my-journal.md",
+       "path": "content/courses/acting/00-studio/labs/04-start-my-journal.md",
+       "title": "Lab 0C: Start your journal",
+       "mins": 15,
+       "mood": "",
+       "words": 54
+      }
+     ],
+     "has": [
+      "level.md",
+      "resources.md",
+      "cards.txt",
+      "quiz.txt",
+      "gate.md"
+     ]
+    },
+    {
+     "n": "01",
+     "dir": "01-instrument",
+     "title": "Your Instrument: Body, Breath, Voice and Attention",
+     "tagline": "Before technique, a free body and a quiet mind.",
+     "lessons": [
+      {
+       "n": "01",
+       "file": "01-ch-1-the-first-test-what-your-habits-give-away.md",
+       "path": "content/courses/acting/01-instrument/lessons/01-ch-1-the-first-test-what-your-habits-give-away.md",
+       "title": "Ch. 1, The First Test: what your habits give away",
+       "mins": 10,
+       "mood": "morning-mist",
+       "words": 522
+      },
+      {
+       "n": "02",
+       "file": "02-ch-2-when-acting-is-an-art-living-the-part-not-imi.md",
+       "path": "content/courses/acting/01-instrument/lessons/02-ch-2-when-acting-is-an-art-living-the-part-not-imi.md",
+       "title": "Ch. 2, When Acting Is an Art: living the part, not imitating it",
+       "mins": 8,
+       "mood": "green-fields",
+       "words": 476
+      },
+      {
+       "n": "03",
+       "file": "03-ch-3-action-the-magic-if-and-given-circumstances.md",
+       "path": "content/courses/acting/01-instrument/lessons/03-ch-3-action-the-magic-if-and-given-circumstances.md",
+       "title": "Ch. 3, Action: the Magic If and Given Circumstances",
+       "mins": 10,
+       "mood": "criterion-paper",
+       "words": 504
+      },
+      {
+       "n": "04",
+       "file": "04-ch-4-imagination-building-the-life-behind-the-line.md",
+       "path": "content/courses/acting/01-instrument/lessons/04-ch-4-imagination-building-the-life-behind-the-line.md",
+       "title": "Ch. 4, Imagination: building the life behind the lines",
+       "mins": 10,
+       "mood": "golden-hour",
+       "words": 442
+      },
+      {
+       "n": "05",
+       "file": "05-ch-5-concentration-of-attention-the-circles.md",
+       "path": "content/courses/acting/01-instrument/lessons/05-ch-5-concentration-of-attention-the-circles.md",
+       "title": "Ch. 5, Concentration of Attention: the circles",
+       "mins": 10,
+       "mood": "sea",
+       "words": 503
+      },
+      {
+       "n": "06",
+       "file": "06-ch-6-relaxation-of-muscles-tension-is-the-enemy-of.md",
+       "path": "content/courses/acting/01-instrument/lessons/06-ch-6-relaxation-of-muscles-tension-is-the-enemy-of.md",
+       "title": "Ch. 6, Relaxation of Muscles: tension is the enemy of truth",
+       "mins": 10,
+       "mood": "forest",
+       "words": 463
+      },
+      {
+       "n": "07",
+       "file": "07-body-and-voice-basics.md",
+       "path": "content/courses/acting/01-instrument/lessons/07-body-and-voice-basics.md",
+       "title": "Body and voice basics",
+       "mins": 10,
+       "mood": "sky",
+       "words": 530
+      },
+      {
+       "n": "08",
+       "file": "08-a-ten-minute-warm-up-step-by-step.md",
+       "path": "content/courses/acting/01-instrument/lessons/08-a-ten-minute-warm-up-step-by-step.md",
+       "title": "A ten-minute warm-up, step by step",
+       "mins": 9,
+       "mood": "",
+       "words": 596
+      },
+      {
+       "n": "09",
+       "file": "09-looking-after-your-voice-on-long-days.md",
+       "path": "content/courses/acting/01-instrument/lessons/09-looking-after-your-voice-on-long-days.md",
+       "title": "Looking after your voice on long days",
+       "mins": 7,
+       "mood": "",
+       "words": 802
+      },
+      {
+       "n": "10",
+       "file": "10-vocal-anatomy-breath-mechanics-and-ipa.md",
+       "path": "content/courses/acting/01-instrument/lessons/10-vocal-anatomy-breath-mechanics-and-ipa.md",
+       "title": "Vocal anatomy, breath mechanics, and the IPA",
+       "mins": 20,
+       "mood": "sky",
+       "words": 870
+      },
+      {
+       "n": "11",
+       "file": "11-somatic-and-movement-systems-alexander-feldenkrais-laban.md",
+       "path": "content/courses/acting/01-instrument/lessons/11-somatic-and-movement-systems-alexander-feldenkrais-laban.md",
+       "title": "Somatic and movement systems: Alexander, Feldenkrais, and Laban",
+       "mins": 20,
+       "mood": "sky",
+       "words": 829
+      }
+     ],
+     "labs": [
+      {
+       "n": "L01",
+       "file": "01-silent-object-endowment.md",
+       "path": "content/courses/acting/01-instrument/labs/01-silent-object-endowment.md",
+       "title": "Lab 1A: Silent object endowment",
+       "mins": 15,
+       "mood": "",
+       "words": 102
+      },
+      {
+       "n": "L02",
+       "file": "02-the-60-second-stillness-test.md",
+       "path": "content/courses/acting/01-instrument/labs/02-the-60-second-stillness-test.md",
+       "title": "Lab 1B: The 60-second stillness test",
+       "mins": 15,
+       "mood": "",
+       "words": 75
+      },
+      {
+       "n": "L03",
+       "file": "03-circles-of-attention-walk.md",
+       "path": "content/courses/acting/01-instrument/labs/03-circles-of-attention-walk.md",
+       "title": "Lab 1C: Circles of attention walk",
+       "mins": 20,
+       "mood": "",
+       "words": 79
+      },
+      {
+       "n": "L04",
+       "file": "04-tension-scan-and-spinal-reset.md",
+       "path": "content/courses/acting/01-instrument/labs/04-tension-scan-and-spinal-reset.md",
+       "title": "Lab 1E: Tension scan and spinal reset",
+       "mins": 8,
+       "mood": "",
+       "words": 90
+      },
+      {
+       "n": "L05",
+       "file": "05-second-circle-lens-test.md",
+       "path": "content/courses/acting/01-instrument/labs/05-second-circle-lens-test.md",
+       "title": "Lab 1F: Second-circle lens test",
+       "mins": 10,
+       "mood": "",
+       "words": 93
+      },
+      {
+       "n": "L06",
+       "file": "06-build-and-keep-my-daily-warm-up.md",
+       "path": "content/courses/acting/01-instrument/labs/06-build-and-keep-my-daily-warm-up.md",
+       "title": "Lab 1D: Build and keep your daily warm-up",
+       "mins": 15,
+       "mood": "",
+       "words": 63
+      }
+     ],
+     "has": [
+      "level.md",
+      "resources.md",
+      "cards.txt",
+      "quiz.txt",
+      "gate.md"
+     ]
+    },
+    {
+     "n": "02",
+     "dir": "02-inner-truth",
+     "title": "Inner Truth: Objectives, Listening & Emotion",
+     "tagline": "Want something from the other person, and let them change you.",
+     "lessons": [
+      {
+       "n": "01",
+       "file": "01-ch-7-units-and-objectives-carve-the-scene-into-wan.md",
+       "path": "content/courses/acting/02-inner-truth/lessons/01-ch-7-units-and-objectives-carve-the-scene-into-wan.md",
+       "title": "Ch. 7, Units and Objectives: carve the scene into wants",
+       "mins": 9,
+       "mood": "desert",
+       "words": 1134
+      },
+      {
+       "n": "02",
+       "file": "02-ch-8-faith-and-a-sense-of-truth-believe-the-small.md",
+       "path": "content/courses/acting/02-inner-truth/lessons/02-ch-8-faith-and-a-sense-of-truth-believe-the-small.md",
+       "title": "Ch. 8, Faith and a Sense of Truth: believe the small things",
+       "mins": 8,
+       "mood": "waterfall",
+       "words": 1382
+      },
+      {
+       "n": "03",
+       "file": "03-ch-9-emotion-memory-the-safe-way.md",
+       "path": "content/courses/acting/02-inner-truth/lessons/03-ch-9-emotion-memory-the-safe-way.md",
+       "title": "Ch. 9, Emotion Memory: the safe way",
+       "mins": 9,
+       "mood": "mountain",
+       "words": 1341
+      },
+      {
+       "n": "04",
+       "file": "04-ch-10-communion-acting-is-an-exchange.md",
+       "path": "content/courses/acting/02-inner-truth/lessons/04-ch-10-communion-acting-is-an-exchange.md",
+       "title": "Ch. 10, Communion: acting is an exchange",
+       "mins": 9,
+       "mood": "morning-mist",
+       "words": 1359
+      },
+      {
+       "n": "05",
+       "file": "05-ch-11-adaptation-change-the-tactic-keep-the-want.md",
+       "path": "content/courses/acting/02-inner-truth/lessons/05-ch-11-adaptation-change-the-tactic-keep-the-want.md",
+       "title": "Ch. 11, Adaptation: change the tactic, keep the want",
+       "mins": 8,
+       "mood": "green-fields",
+       "words": 1081
+      },
+      {
+       "n": "06",
+       "file": "06-ch-12-inner-motive-forces-mind-will-and-feeling.md",
+       "path": "content/courses/acting/02-inner-truth/lessons/06-ch-12-inner-motive-forces-mind-will-and-feeling.md",
+       "title": "Ch. 12, Inner Motive Forces: mind, will and feeling",
+       "mins": 8,
+       "mood": "criterion-paper",
+       "words": 1074
+      },
+      {
+       "n": "07",
+       "file": "07-putting-it-together-a-scene-map-you-can-run-alone.md",
+       "path": "content/courses/acting/02-inner-truth/lessons/07-putting-it-together-a-scene-map-you-can-run-alone.md",
+       "title": "Putting it together: a scene map you can run alone",
+       "mins": 8,
+       "mood": "golden-hour",
+       "words": 1334
+      },
+      {
+       "n": "08",
+       "file": "08-competing-acting-schools-donnellan-lecoq-grotowski-brecht.md",
+       "path": "content/courses/acting/02-inner-truth/lessons/08-competing-acting-schools-donnellan-lecoq-grotowski-brecht.md",
+       "title": "Competing acting schools: Donnellan, Lecoq, Grotowski, and Brecht",
+       "mins": 22,
+       "mood": "sky",
+       "words": 864
+      },
+      {
+       "n": "09",
+       "file": "09-psychology-for-actors-cognitive-social-developmental-personality.md",
+       "path": "content/courses/acting/02-inner-truth/lessons/09-psychology-for-actors-cognitive-social-developmental-personality.md",
+       "title": "Psychology for actors: cognitive, social, developmental, and personality lenses",
+       "mins": 22,
+       "mood": "sky",
+       "words": 717
+      }
+     ],
+     "labs": [
+      {
+       "n": "L01",
+       "file": "01-objective-verb-scene-break.md",
+       "path": "content/courses/acting/02-inner-truth/labs/01-objective-verb-scene-break.md",
+       "title": "Lab 2A: Objective-verb scene break",
+       "mins": 30,
+       "mood": "",
+       "words": 125
+      },
+      {
+       "n": "L02",
+       "file": "02-the-repetition-game-meisner.md",
+       "path": "content/courses/acting/02-inner-truth/labs/02-the-repetition-game-meisner.md",
+       "title": "Lab 2B: The repetition game (Meisner)",
+       "mins": 25,
+       "mood": "",
+       "words": 159
+      },
+      {
+       "n": "L03",
+       "file": "03-sensory-triggers-the-safe-way.md",
+       "path": "content/courses/acting/02-inner-truth/labs/03-sensory-triggers-the-safe-way.md",
+       "title": "Lab 2C: Sensory triggers: the safe way",
+       "mins": 20,
+       "mood": "",
+       "words": 153
+      },
+      {
+       "n": "L04",
+       "file": "04-given-circumstances-worksheet.md",
+       "path": "content/courses/acting/02-inner-truth/labs/04-given-circumstances-worksheet.md",
+       "title": "Lab 2D: Given circumstances worksheet",
+       "mins": 25,
+       "mood": "",
+       "words": 99
+      }
+     ],
+     "has": [
+      "level.md",
+      "resources.md",
+      "cards.txt",
+      "quiz.txt",
+      "gate.md"
+     ]
+    },
+    {
+     "n": "03",
+     "dir": "03-the-frame",
+     "title": "The Frame: Camera, Eyelines & Continuity",
+     "tagline": "Know what the lens can see, and give it only what is true.",
+     "lessons": [
+      {
+       "n": "01",
+       "file": "01-shot-sizes-what-the-frame-can-see.md",
+       "path": "content/courses/acting/03-the-frame/lessons/01-shot-sizes-what-the-frame-can-see.md",
+       "title": "Shot sizes: what the frame can see",
+       "mins": 9,
+       "mood": "sea",
+       "words": 1209
+      },
+      {
+       "n": "02",
+       "file": "02-framing-and-coverage-singles-two-shots-and-over-th.md",
+       "path": "content/courses/acting/03-the-frame/lessons/02-framing-and-coverage-singles-two-shots-and-over-th.md",
+       "title": "Framing and coverage: singles, two-shots and over-the-shoulders",
+       "mins": 9,
+       "mood": "forest",
+       "words": 1142
+      },
+      {
+       "n": "03",
+       "file": "03-angles-and-lenses-what-the-camera-does-to-you.md",
+       "path": "content/courses/acting/03-the-frame/lessons/03-angles-and-lenses-what-the-camera-does-to-you.md",
+       "title": "Angles and lenses: what the camera does to you",
+       "mins": 8,
+       "mood": "sky",
+       "words": 1131
+      },
+      {
+       "n": "04",
+       "file": "04-eyelines-and-the-180-degree-line-where-to-look-and.md",
+       "path": "content/courses/acting/03-the-frame/lessons/04-eyelines-and-the-180-degree-line-where-to-look-and.md",
+       "title": "Eyelines and the 180-degree line: where to look and why",
+       "mins": 9,
+       "mood": "desert",
+       "words": 1109
+      },
+      {
+       "n": "05",
+       "file": "05-continuity-say-it-do-it-and-do-it-again-the-same-w.md",
+       "path": "content/courses/acting/03-the-frame/lessons/05-continuity-say-it-do-it-and-do-it-again-the-same-w.md",
+       "title": "Continuity: say it, do it, and do it again the same way",
+       "mins": 9,
+       "mood": "waterfall",
+       "words": 1098
+      },
+      {
+       "n": "06",
+       "file": "06-marks-movement-and-holding-the-frame.md",
+       "path": "content/courses/acting/03-the-frame/lessons/06-marks-movement-and-holding-the-frame.md",
+       "title": "Marks, movement and holding the frame",
+       "mins": 8,
+       "mood": "mountain",
+       "words": 1074
+      },
+      {
+       "n": "07",
+       "file": "07-putting-it-together-a-frame-plan-you-can-shoot-alo.md",
+       "path": "content/courses/acting/03-the-frame/lessons/07-putting-it-together-a-frame-plan-you-can-shoot-alo.md",
+       "title": "Putting it together: a frame plan you can shoot alone",
+       "mins": 8,
+       "mood": "morning-mist",
+       "words": 1039
+      },
+      {
+       "n": "08",
+       "file": "08-screen-acting-history-and-micro-performance-mechanics.md",
+       "path": "content/courses/acting/03-the-frame/lessons/08-screen-acting-history-and-micro-performance-mechanics.md",
+       "title": "Screen acting history and micro-performance mechanics",
+       "mins": 20,
+       "mood": "sky",
+       "words": 702
+      },
+      {
+       "n": "09",
+       "file": "09-global-actor-case-files-transferable-craft-systems.md",
+       "path": "content/courses/acting/03-the-frame/lessons/09-global-actor-case-files-transferable-craft-systems.md",
+       "title": "Global actor case files: transferable craft systems",
+       "mins": 24,
+       "mood": "sky",
+       "words": 786
+      }
+     ],
+     "labs": [
+      {
+       "n": "L01",
+       "file": "01-the-shot-size-ladder.md",
+       "path": "content/courses/acting/03-the-frame/labs/01-the-shot-size-ladder.md",
+       "title": "Lab 3A: The shot-size ladder",
+       "mins": 30,
+       "mood": "",
+       "words": 189
+      },
+      {
+       "n": "L02",
+       "file": "02-eyelines-and-the-line.md",
+       "path": "content/courses/acting/03-the-frame/labs/02-eyelines-and-the-line.md",
+       "title": "Lab 3B: Eyelines and the line",
+       "mins": 30,
+       "mood": "",
+       "words": 232
+      },
+      {
+       "n": "L03",
+       "file": "03-the-continuity-match.md",
+       "path": "content/courses/acting/03-the-frame/labs/03-the-continuity-match.md",
+       "title": "Lab 3C: The continuity match",
+       "mins": 30,
+       "mood": "",
+       "words": 162
+      },
+      {
+       "n": "L04",
+       "file": "04-shot-log-of-a-short-film.md",
+       "path": "content/courses/acting/03-the-frame/labs/04-shot-log-of-a-short-film.md",
+       "title": "Lab 3D: Shot log of a short film",
+       "mins": 25,
+       "mood": "",
+       "words": 133
+      }
+     ],
+     "has": [
+      "level.md",
+      "resources.md",
+      "cards.txt",
+      "quiz.txt",
+      "gate.md"
+     ]
+    },
+    {
+     "n": "04",
+     "dir": "04-the-script-alive",
+     "title": "The Script Alive: Analysis, Improvisation & Accent",
+     "tagline": "Know the page well enough to leave it, and stay alive when it changes.",
+     "lessons": [
+      {
+       "n": "01",
+       "file": "01-read-it-like-an-actor-story-facts-and-the-three-so.md",
+       "path": "content/courses/acting/04-the-script-alive/lessons/01-read-it-like-an-actor-story-facts-and-the-three-so.md",
+       "title": "Read it like an actor: story, facts and the three sources",
+       "mins": 9,
+       "mood": "green-fields",
+       "words": 1102
+      },
+      {
+       "n": "02",
+       "file": "02-score-the-page-beats-verbs-and-operative-words.md",
+       "path": "content/courses/acting/04-the-script-alive/lessons/02-score-the-page-beats-verbs-and-operative-words.md",
+       "title": "Score the page: beats, verbs and operative words",
+       "mins": 9,
+       "mood": "criterion-paper",
+       "words": 994
+      },
+      {
+       "n": "03",
+       "file": "03-subtext-what-is-said-what-is-done-what-is-thought.md",
+       "path": "content/courses/acting/04-the-script-alive/lessons/03-subtext-what-is-said-what-is-done-what-is-thought.md",
+       "title": "Subtext: what is said, what is done, what is thought",
+       "mins": 9,
+       "mood": "golden-hour",
+       "words": 1007
+      },
+      {
+       "n": "04",
+       "file": "04-yes-and-improvisation-as-listening.md",
+       "path": "content/courses/acting/04-the-script-alive/lessons/04-yes-and-improvisation-as-listening.md",
+       "title": "Yes, and: improvisation as listening",
+       "mins": 8,
+       "mood": "sea",
+       "words": 864
+      },
+      {
+       "n": "05",
+       "file": "05-when-it-goes-wrong-staying-alive-and-adapting-live.md",
+       "path": "content/courses/acting/04-the-script-alive/lessons/05-when-it-goes-wrong-staying-alive-and-adapting-live.md",
+       "title": "When it goes wrong: staying alive and adapting live",
+       "mins": 8,
+       "mood": "forest",
+       "words": 856
+      },
+      {
+       "n": "06",
+       "file": "06-accent-and-dialect-sounds-rhythm-and-respect.md",
+       "path": "content/courses/acting/04-the-script-alive/lessons/06-accent-and-dialect-sounds-rhythm-and-respect.md",
+       "title": "Accent and dialect: sounds, rhythm and respect",
+       "mins": 9,
+       "mood": "sky",
+       "words": 1106
+      },
+      {
+       "n": "07",
+       "file": "07-putting-it-together-the-twenty-minute-breakdown.md",
+       "path": "content/courses/acting/04-the-script-alive/lessons/07-putting-it-together-the-twenty-minute-breakdown.md",
+       "title": "Putting it together: the twenty-minute breakdown",
+       "mins": 8,
+       "mood": "desert",
+       "words": 916
+      },
+      {
+       "n": "08",
+       "file": "08-heightened-text-physical-storytelling-and-ensemble.md",
+       "path": "content/courses/acting/04-the-script-alive/lessons/08-heightened-text-physical-storytelling-and-ensemble.md",
+       "title": "Heightened text, physical storytelling and ensemble scenes",
+       "mins": 4,
+       "mood": "",
+       "words": 808
+      },
+      {
+       "n": "09",
+       "file": "09-shakespeare-verse-scansion-and-classical-rhetoric.md",
+       "path": "content/courses/acting/04-the-script-alive/lessons/09-shakespeare-verse-scansion-and-classical-rhetoric.md",
+       "title": "Shakespeare, verse scansion, and classical rhetoric",
+       "mins": 22,
+       "mood": "sky",
+       "words": 728
+      },
+      {
+       "n": "10",
+       "file": "10-status-improvisation-and-devised-theatre.md",
+       "path": "content/courses/acting/04-the-script-alive/lessons/10-status-improvisation-and-devised-theatre.md",
+       "title": "Status improvisation and devised theatre",
+       "mins": 20,
+       "mood": "sky",
+       "words": 695
+      }
+     ],
+     "labs": [
+      {
+       "n": "L01",
+       "file": "01-twenty-minute-script-breakdown.md",
+       "path": "content/courses/acting/04-the-script-alive/labs/01-twenty-minute-script-breakdown.md",
+       "title": "Lab 4A: Twenty-minute script breakdown",
+       "mins": 35,
+       "mood": "",
+       "words": 149
+      },
+      {
+       "n": "L02",
+       "file": "02-subtext-sheet-and-the-seven-meanings.md",
+       "path": "content/courses/acting/04-the-script-alive/labs/02-subtext-sheet-and-the-seven-meanings.md",
+       "title": "Lab 4B: Subtext sheet and the seven meanings",
+       "mins": 20,
+       "mood": "",
+       "words": 145
+      },
+      {
+       "n": "L03",
+       "file": "03-the-yes-and-chain.md",
+       "path": "content/courses/acting/04-the-script-alive/labs/03-the-yes-and-chain.md",
+       "title": "Lab 4C: The yes-and chain",
+       "mins": 20,
+       "mood": "",
+       "words": 165
+      },
+      {
+       "n": "L04",
+       "file": "04-accent-ear-training.md",
+       "path": "content/courses/acting/04-the-script-alive/labs/04-accent-ear-training.md",
+       "title": "Lab 4D: Accent ear-training",
+       "mins": 30,
+       "mood": "",
+       "words": 144
+      },
+      {
+       "n": "L05",
+       "file": "05-surprise-cards-adapting-live.md",
+       "path": "content/courses/acting/04-the-script-alive/labs/05-surprise-cards-adapting-live.md",
+       "title": "Lab 4E: Surprise cards: adapting live",
+       "mins": 25,
+       "mood": "",
+       "words": 124
+      }
+     ],
+     "has": [
+      "level.md",
+      "resources.md",
+      "cards.txt",
+      "quiz.txt",
+      "gate.md"
+     ]
+    },
+    {
+     "n": "05",
+     "dir": "05-launch",
+     "title": "Auditions, Self-Tapes & Career Launch",
+     "tagline": "Talent does not book itself. Turn training into tapes, tapes into opportunities.",
+     "lessons": [
+      {
+       "n": "01",
+       "file": "01-what-casting-directors-decide-in-ten-seconds.md",
+       "path": "content/courses/acting/05-launch/lessons/01-what-casting-directors-decide-in-ten-seconds.md",
+       "title": "What casting directors decide in ten seconds",
+       "mins": 6,
+       "mood": "waterfall",
+       "words": 915
+      },
+      {
+       "n": "02",
+       "file": "02-lighting-sound-and-frame-for-a-broadcast-ready-sel.md",
+       "path": "content/courses/acting/05-launch/lessons/02-lighting-sound-and-frame-for-a-broadcast-ready-sel.md",
+       "title": "Lighting, sound, and frame for a broadcast-ready self-tape",
+       "mins": 7,
+       "mood": "mountain",
+       "words": 939
+      },
+      {
+       "n": "03",
+       "file": "03-how-to-slate-without-breaking-your-spell.md",
+       "path": "content/courses/acting/05-launch/lessons/03-how-to-slate-without-breaking-your-spell.md",
+       "title": "How to slate without breaking your spell",
+       "mins": 6,
+       "mood": "morning-mist",
+       "words": 881
+      },
+      {
+       "n": "04",
+       "file": "04-choosing-contrasting-scenes-for-your-3-genre-portf.md",
+       "path": "content/courses/acting/05-launch/lessons/04-choosing-contrasting-scenes-for-your-3-genre-portf.md",
+       "title": "Choosing contrasting scenes for your 3-genre portfolio",
+       "mins": 6,
+       "mood": "green-fields",
+       "words": 822
+      },
+      {
+       "n": "05",
+       "file": "05-editing-a-60-to-90-second-reel-that-hooks-fast.md",
+       "path": "content/courses/acting/05-launch/lessons/05-editing-a-60-to-90-second-reel-that-hooks-fast.md",
+       "title": "Editing a 60-to-90-second reel that hooks fast",
+       "mins": 6,
+       "mood": "criterion-paper",
+       "words": 920
+      },
+      {
+       "n": "06",
+       "file": "06-headshots-one-page-resume-and-your-casting-presenc.md",
+       "path": "content/courses/acting/05-launch/lessons/06-headshots-one-page-resume-and-your-casting-presenc.md",
+       "title": "Headshots, one-page resume, and your casting presence",
+       "mins": 6,
+       "mood": "golden-hour",
+       "words": 784
+      },
+      {
+       "n": "07",
+       "file": "07-the-self-tape-session-minute-by-minute.md",
+       "path": "content/courses/acting/05-launch/lessons/07-the-self-tape-session-minute-by-minute.md",
+       "title": "The self-tape session, minute by minute",
+       "mins": 9,
+       "mood": "",
+       "words": 905
+      },
+      {
+       "n": "08",
+       "file": "08-reading-with-a-reader.md",
+       "path": "content/courses/acting/05-launch/lessons/08-reading-with-a-reader.md",
+       "title": "Reading with a reader: giving and taking cues on tape",
+       "mins": 8,
+       "mood": "",
+       "words": 899
+      },
+      {
+       "n": "09",
+       "file": "09-the-first-send-checklist.md",
+       "path": "content/courses/acting/05-launch/lessons/09-the-first-send-checklist.md",
+       "title": "The first-send checklist: files, names, email and follow-up",
+       "mins": 7,
+       "mood": "",
+       "words": 781
+      },
+      {
+       "n": "10",
+       "file": "10-turning-rejection-into-career-momentum-in-your-twe.md",
+       "path": "content/courses/acting/05-launch/lessons/10-turning-rejection-into-career-momentum-in-your-twe.md",
+       "title": "Turning rejection into career momentum in your twenties",
+       "mins": 7,
+       "mood": "sea",
+       "words": 784
+      },
+      {
+       "n": "11",
+       "file": "11-running-an-audition-and-facing-the-room.md",
+       "path": "content/courses/acting/05-launch/lessons/11-running-an-audition-and-facing-the-room.md",
+       "title": "Facing an audition as an actor — and running one as a director",
+       "mins": 4,
+       "mood": "",
+       "words": 792
+      },
+      {
+       "n": "12",
+       "file": "12-audition-psychology-and-performance-under-pressure.md",
+       "path": "content/courses/acting/05-launch/lessons/12-audition-psychology-and-performance-under-pressure.md",
+       "title": "Audition psychology and performance under pressure",
+       "mins": 18,
+       "mood": "sky",
+       "words": 830
+      },
+      {
+       "n": "13",
+       "file": "13-international-acting-markets-and-pathways.md",
+       "path": "content/courses/acting/05-launch/lessons/13-international-acting-markets-and-pathways.md",
+       "title": "International acting markets and pathways",
+       "mins": 20,
+       "mood": "sky",
+       "words": 867
+      },
+      {
+       "n": "14",
+       "file": "14-professional-ethics-intimacy-consent-and-set-safety.md",
+       "path": "content/courses/acting/05-launch/lessons/14-professional-ethics-intimacy-consent-and-set-safety.md",
+       "title": "Professional ethics, intimacy, consent, and set safety",
+       "mins": 18,
+       "mood": "sky",
+       "words": 977
+      }
+     ],
+     "labs": [
+      {
+       "n": "L01",
+       "file": "01-3-genre-self-tape-portfolio.md",
+       "path": "content/courses/acting/05-launch/labs/01-3-genre-self-tape-portfolio.md",
+       "title": "Lab 5A: 3-Genre Self-Tape Portfolio",
+       "mins": 90,
+       "mood": "",
+       "words": 94
+      },
+      {
+       "n": "L02",
+       "file": "02-the-60-to-90-second-reel.md",
+       "path": "content/courses/acting/05-launch/labs/02-the-60-to-90-second-reel.md",
+       "title": "Lab 5B: The 60-to-90-Second Reel",
+       "mins": 45,
+       "mood": "",
+       "words": 80
+      },
+      {
+       "n": "L03",
+       "file": "03-resume-natural-light-photos.md",
+       "path": "content/courses/acting/05-launch/labs/03-resume-natural-light-photos.md",
+       "title": "Lab 5C: Resume + Natural-Light Photos",
+       "mins": 40,
+       "mood": "",
+       "words": 72
+      },
+      {
+       "n": "L04",
+       "file": "04-the-audition-day-routine.md",
+       "path": "content/courses/acting/05-launch/labs/04-the-audition-day-routine.md",
+       "title": "Lab 5D: The Audition Day Routine",
+       "mins": 20,
+       "mood": "",
+       "words": 77
+      },
+      {
+       "n": "L05",
+       "file": "05-the-submission-log.md",
+       "path": "content/courses/acting/05-launch/labs/05-the-submission-log.md",
+       "title": "Lab 5E: The Submission Log",
+       "mins": 15,
+       "mood": "",
+       "words": 58
+      }
+     ],
+     "has": [
+      "level.md",
+      "resources.md",
+      "cards.txt",
+      "quiz.txt",
+      "gate.md"
+     ]
+    },
+    {
+     "n": "06",
+     "dir": "06-the-story",
+     "title": "The Story: Structure, Arcs & Subtext",
+     "tagline": "Know where your scene sits in the whole, and what lies beneath the words.",
+     "lessons": [
+      {
+       "n": "01",
+       "file": "01-story-structure-where-does-my-scene-sit-in-the-who.md",
+       "path": "content/courses/acting/06-the-story/lessons/01-story-structure-where-does-my-scene-sit-in-the-who.md",
+       "title": "Story structure: where does my scene sit in the whole?",
+       "mins": 9,
+       "mood": "forest",
+       "words": 1102
+      },
+      {
+       "n": "02",
+       "file": "02-character-arcs-wants-needs-and-the-lie-a-person-be.md",
+       "path": "content/courses/acting/06-the-story/lessons/02-character-arcs-wants-needs-and-the-lie-a-person-be.md",
+       "title": "Character arcs: wants, needs and the lie a person believes",
+       "mins": 9,
+       "mood": "sky",
+       "words": 1001
+      },
+      {
+       "n": "03",
+       "file": "03-the-anatomy-of-a-scene-want-obstacle-turn.md",
+       "path": "content/courses/acting/06-the-story/lessons/03-the-anatomy-of-a-scene-want-obstacle-turn.md",
+       "title": "The anatomy of a scene: want, obstacle, turn",
+       "mins": 8,
+       "mood": "desert",
+       "words": 916
+      },
+      {
+       "n": "04",
+       "file": "04-subtext-what-is-said-and-what-is-meant.md",
+       "path": "content/courses/acting/06-the-story/lessons/04-subtext-what-is-said-and-what-is-meant.md",
+       "title": "Subtext: what is said and what is meant",
+       "mins": 9,
+       "mood": "waterfall",
+       "words": 958
+      },
+      {
+       "n": "05",
+       "file": "05-antagonists-the-person-in-the-way-has-a-point.md",
+       "path": "content/courses/acting/06-the-story/lessons/05-antagonists-the-person-in-the-way-has-a-point.md",
+       "title": "Antagonists: the person in the way has a point",
+       "mins": 8,
+       "mood": "mountain",
+       "words": 846
+      },
+      {
+       "n": "06",
+       "file": "06-openings-and-entrances-the-first-thirty-seconds.md",
+       "path": "content/courses/acting/06-the-story/lessons/06-openings-and-entrances-the-first-thirty-seconds.md",
+       "title": "Openings and entrances: the first thirty seconds",
+       "mins": 8,
+       "mood": "morning-mist",
+       "words": 890
+      },
+      {
+       "n": "07",
+       "file": "07-putting-it-together-a-story-map-you-can-run-alone.md",
+       "path": "content/courses/acting/06-the-story/lessons/07-putting-it-together-a-story-map-you-can-run-alone.md",
+       "title": "Putting it together: a story map you can run alone",
+       "mins": 8,
+       "mood": "green-fields",
+       "words": 876
+      },
+      {
+       "n": "08",
+       "file": "08-screenplay-format-revision-and-table-reads.md",
+       "path": "content/courses/acting/06-the-story/lessons/08-screenplay-format-revision-and-table-reads.md",
+       "title": "Screenplay format, revision passes and table reads",
+       "mins": 3,
+       "mood": "",
+       "words": 578
+      },
+      {
+       "n": "09",
+       "file": "09-symbolism-motifs-and-visual-metaphor.md",
+       "path": "content/courses/acting/06-the-story/lessons/09-symbolism-motifs-and-visual-metaphor.md",
+       "title": "Symbolism, motifs and visual metaphor in cinema",
+       "mins": 2,
+       "mood": "",
+       "words": 453
+      },
+      {
+       "n": "10",
+       "file": "10-epic-plots-myth-and-literary-adaptation.md",
+       "path": "content/courses/acting/06-the-story/lessons/10-epic-plots-myth-and-literary-adaptation.md",
+       "title": "Epic plots, myth (from The Odyssey to Dune) and adaptation",
+       "mins": 2,
+       "mood": "",
+       "words": 494
+      },
+      {
+       "n": "11",
+       "file": "11-genre-contracts-thriller-horror-and-essay-film.md",
+       "path": "content/courses/acting/06-the-story/lessons/11-genre-contracts-thriller-horror-and-essay-film.md",
+       "title": "Genre contracts, thriller, horror and experimental form",
+       "mins": 4,
+       "mood": "",
+       "words": 900
+      },
+      {
+       "n": "12",
+       "file": "12-dramatic-theory-and-story-theorist-matrix.md",
+       "path": "content/courses/acting/06-the-story/lessons/12-dramatic-theory-and-story-theorist-matrix.md",
+       "title": "Dramatic theory and story theorist matrix",
+       "mins": 28,
+       "mood": "paper",
+       "words": 743
+      },
+      {
+       "n": "13",
+       "file": "13-character-architecture-dialogue-and-nonlinear-engineering.md",
+       "path": "content/courses/acting/06-the-story/lessons/13-character-architecture-dialogue-and-nonlinear-engineering.md",
+       "title": "Character architecture, dialogue, and nonlinear engineering",
+       "mins": 28,
+       "mood": "paper",
+       "words": 720
+      },
+      {
+       "n": "14",
+       "file": "14-adaptation-methodology-and-world-cinema-narrative-forms.md",
+       "path": "content/courses/acting/06-the-story/lessons/14-adaptation-methodology-and-world-cinema-narrative-forms.md",
+       "title": "Adaptation methodology and non-Western narrative forms",
+       "mins": 24,
+       "mood": "paper",
+       "words": 611
+      }
+     ],
+     "labs": [
+      {
+       "n": "L01",
+       "file": "01-place-the-scene.md",
+       "path": "content/courses/acting/06-the-story/labs/01-place-the-scene.md",
+       "title": "Lab 6A: Place the scene",
+       "mins": 30,
+       "mood": "",
+       "words": 140
+      },
+      {
+       "n": "L02",
+       "file": "02-subtext-rewrite.md",
+       "path": "content/courses/acting/06-the-story/labs/02-subtext-rewrite.md",
+       "title": "Lab 6B: Subtext rewrite",
+       "mins": 30,
+       "mood": "",
+       "words": 138
+      },
+      {
+       "n": "L03",
+       "file": "03-the-other-side.md",
+       "path": "content/courses/acting/06-the-story/labs/03-the-other-side.md",
+       "title": "Lab 6C: The other side",
+       "mins": 30,
+       "mood": "",
+       "words": 132
+      },
+      {
+       "n": "L04",
+       "file": "04-write-one-page.md",
+       "path": "content/courses/acting/06-the-story/labs/04-write-one-page.md",
+       "title": "Lab 6D: Write one page",
+       "mins": 40,
+       "mood": "",
+       "words": 119
+      }
+     ],
+     "has": [
+      "level.md",
+      "resources.md",
+      "cards.txt",
+      "quiz.txt",
+      "gate.md"
+     ]
+    },
+    {
+     "n": "07",
+     "dir": "07-the-cut",
+     "title": "The Cut: Movement, Editing, Light & Sound",
+     "tagline": "Know what happens to your performance after the frame is set.",
+     "lessons": [
+      {
+       "n": "01",
+       "file": "01-camera-movement-when-the-frame-moves-with-you.md",
+       "path": "content/courses/acting/07-the-cut/lessons/01-camera-movement-when-the-frame-moves-with-you.md",
+       "title": "Camera movement: when the frame moves with you",
+       "mins": 9,
+       "mood": "criterion-paper",
+       "words": 1149
+      },
+      {
+       "n": "02",
+       "file": "02-the-edit-how-your-performance-is-chosen-and-cut.md",
+       "path": "content/courses/acting/07-the-cut/lessons/02-the-edit-how-your-performance-is-chosen-and-cut.md",
+       "title": "The edit: how your performance is chosen and cut",
+       "mins": 9,
+       "mood": "golden-hour",
+       "words": 1074
+      },
+      {
+       "n": "03",
+       "file": "03-time-on-screen-transitions-ellipsis-and-frame-rate.md",
+       "path": "content/courses/acting/07-the-cut/lessons/03-time-on-screen-transitions-ellipsis-and-frame-rate.md",
+       "title": "Time on screen: transitions, ellipsis and frame rate",
+       "mins": 8,
+       "mood": "sea",
+       "words": 1267
+      },
+      {
+       "n": "04",
+       "file": "04-light-finding-your-key-and-keeping-your-place.md",
+       "path": "content/courses/acting/07-the-cut/lessons/04-light-finding-your-key-and-keeping-your-place.md",
+       "title": "Light: finding your key and keeping your place",
+       "mins": 8,
+       "mood": "forest",
+       "words": 1056
+      },
+      {
+       "n": "05",
+       "file": "05-sound-half-of-the-film-and-half-of-your-performanc.md",
+       "path": "content/courses/acting/07-the-cut/lessons/05-sound-half-of-the-film-and-half-of-your-performanc.md",
+       "title": "Sound: half of the film, and half of your performance",
+       "mins": 9,
+       "mood": "sky",
+       "words": 1025
+      },
+      {
+       "n": "06",
+       "file": "06-comedy-and-the-gag-timing-set-up-and-pay-off.md",
+       "path": "content/courses/acting/07-the-cut/lessons/06-comedy-and-the-gag-timing-set-up-and-pay-off.md",
+       "title": "Comedy and the gag: timing, set-up and pay-off",
+       "mins": 8,
+       "mood": "desert",
+       "words": 917
+      },
+      {
+       "n": "07",
+       "file": "07-putting-it-together-a-craft-check-you-can-run-on-a.md",
+       "path": "content/courses/acting/07-the-cut/lessons/07-putting-it-together-a-craft-check-you-can-run-on-a.md",
+       "title": "Putting it together: a craft check you can run on any set",
+       "mins": 8,
+       "mood": "waterfall",
+       "words": 904
+      },
+      {
+       "n": "08",
+       "file": "08-color-grading-sound-mixing-and-festival-delivery.md",
+       "path": "content/courses/acting/07-the-cut/lessons/08-color-grading-sound-mixing-and-festival-delivery.md",
+       "title": "Color grading, sound mixing and festival delivery",
+       "mins": 4,
+       "mood": "",
+       "words": 776
+      },
+      {
+       "n": "09",
+       "file": "09-cameras-formats-and-large-screen-exhibition.md",
+       "path": "content/courses/acting/07-the-cut/lessons/09-cameras-formats-and-large-screen-exhibition.md",
+       "title": "Different cameras, IMAX, Dolby Atmos and exhibition formats",
+       "mins": 4,
+       "mood": "",
+       "words": 883
+      },
+      {
+       "n": "10",
+       "file": "10-lighting-fixtures-modifiers-and-ratios.md",
+       "path": "content/courses/acting/07-the-cut/lessons/10-lighting-fixtures-modifiers-and-ratios.md",
+       "title": "Different lights, fixtures, modifiers and ratios",
+       "mins": 4,
+       "mood": "",
+       "words": 774
+      },
+      {
+       "n": "11",
+       "file": "11-sound-editing-foley-adr-and-spatial-mixing.md",
+       "path": "content/courses/acting/07-the-cut/lessons/11-sound-editing-foley-adr-and-spatial-mixing.md",
+       "title": "Sound editing, Foley, dialogue layering and spatial mixing",
+       "mins": 2,
+       "mood": "",
+       "words": 460
+      },
+      {
+       "n": "12",
+       "file": "12-editing-rhythm-montage-and-pacing-masterclass.md",
+       "path": "content/courses/acting/07-the-cut/lessons/12-editing-rhythm-montage-and-pacing-masterclass.md",
+       "title": "Editing rhythm, montage, match cuts and DaVinci Resolve",
+       "mins": 3,
+       "mood": "",
+       "words": 559
+      },
+      {
+       "n": "13",
+       "file": "13-film-music-songs-leitmotifs-and-scoring-craft.md",
+       "path": "content/courses/acting/07-the-cut/lessons/13-film-music-songs-leitmotifs-and-scoring-craft.md",
+       "title": "Film music, needle drops, leitmotifs and song storytelling",
+       "mins": 2,
+       "mood": "",
+       "words": 473
+      },
+      {
+       "n": "14",
+       "file": "14-optics-exposure-and-colour-managed-imaging.md",
+       "path": "content/courses/acting/07-the-cut/lessons/14-optics-exposure-and-colour-managed-imaging.md",
+       "title": "Optics, exposure, and colour-managed imaging",
+       "mins": 28,
+       "mood": "paper",
+       "words": 796
+      },
+      {
+       "n": "15",
+       "file": "15-light-physics-inverse-square-law-and-motivated-contrast.md",
+       "path": "content/courses/acting/07-the-cut/lessons/15-light-physics-inverse-square-law-and-motivated-contrast.md",
+       "title": "Light physics, the inverse-square law, and motivated contrast",
+       "mins": 24,
+       "mood": "paper",
+       "words": 664
+      },
+      {
+       "n": "16",
+       "file": "16-eisenstein-five-montages-vs-tarkovsky-duration.md",
+       "path": "content/courses/acting/07-the-cut/lessons/16-eisenstein-five-montages-vs-tarkovsky-duration.md",
+       "title": "Eisenstein's five montages vs. Tarkovsky's duration",
+       "mins": 24,
+       "mood": "paper",
+       "words": 688
+      },
+      {
+       "n": "17",
+       "file": "17-psychoacoustics-sound-perspective-and-sonic-architecture.md",
+       "path": "content/courses/acting/07-the-cut/lessons/17-psychoacoustics-sound-perspective-and-sonic-architecture.md",
+       "title": "Psychoacoustics, sound perspective, and sonic architecture",
+       "mins": 22,
+       "mood": "paper",
+       "words": 676
+      }
+     ],
+     "labs": [
+      {
+       "n": "L01",
+       "file": "01-cut-on-action.md",
+       "path": "content/courses/acting/07-the-cut/labs/01-cut-on-action.md",
+       "title": "Lab 7A: Cut on action",
+       "mins": 30,
+       "mood": "",
+       "words": 145
+      },
+      {
+       "n": "L02",
+       "file": "02-find-your-light.md",
+       "path": "content/courses/acting/07-the-cut/labs/02-find-your-light.md",
+       "title": "Lab 7B: Find your light",
+       "mins": 25,
+       "mood": "",
+       "words": 144
+      },
+      {
+       "n": "L03",
+       "file": "03-clean-sound.md",
+       "path": "content/courses/acting/07-the-cut/labs/03-clean-sound.md",
+       "title": "Lab 7C: Clean sound",
+       "mins": 30,
+       "mood": "",
+       "words": 139
+      },
+      {
+       "n": "L04",
+       "file": "04-a-small-gag.md",
+       "path": "content/courses/acting/07-the-cut/labs/04-a-small-gag.md",
+       "title": "Lab 7D: A small gag",
+       "mins": 30,
+       "mood": "",
+       "words": 130
+      }
+     ],
+     "has": [
+      "level.md",
+      "resources.md",
+      "cards.txt",
+      "quiz.txt",
+      "gate.md"
+     ]
+    },
+    {
+     "n": "08",
+     "dir": "08-directors-eyes",
+     "title": "Through the Director's Eyes: Notes, Blocking, Tone & Frame",
+     "tagline": "Understand what the director sees, and give them a performance they can use.",
+     "lessons": [
+      {
+       "n": "01",
+       "file": "01-what-a-director-actually-does-and-what-they-need-f.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/01-what-a-director-actually-does-and-what-they-need-f.md",
+       "title": "What a director actually does, and what they need from you",
+       "mins": 9,
+       "mood": "mountain",
+       "words": 1196
+      },
+      {
+       "n": "02",
+       "file": "02-taking-direction-turn-every-note-into-a-verb.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/02-taking-direction-turn-every-note-into-a-verb.md",
+       "title": "Taking direction: turn every note into a verb",
+       "mins": 9,
+       "mood": "morning-mist",
+       "words": 1138
+      },
+      {
+       "n": "03",
+       "file": "03-blocking-and-marks-move-with-a-reason-and-repeat-i.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/03-blocking-and-marks-move-with-a-reason-and-repeat-i.md",
+       "title": "Blocking and marks: move with a reason, and repeat it",
+       "mins": 9,
+       "mood": "green-fields",
+       "words": 988
+      },
+      {
+       "n": "04",
+       "file": "04-tone-the-pitch-a-film-is-played-at.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/04-tone-the-pitch-a-film-is-played-at.md",
+       "title": "Tone: the pitch a film is played at",
+       "mins": 8,
+       "mood": "criterion-paper",
+       "words": 905
+      },
+      {
+       "n": "05",
+       "file": "05-the-world-around-you-design-colour-and-mise-en-sc.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/05-the-world-around-you-design-colour-and-mise-en-sc.md",
+       "title": "The world around you: design, colour and mise en scène",
+       "mins": 8,
+       "mood": "golden-hour",
+       "words": 925
+      },
+      {
+       "n": "06",
+       "file": "06-where-the-audience-looks-attention-movement-and-th.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/06-where-the-audience-looks-attention-movement-and-th.md",
+       "title": "Where the audience looks: attention, movement and the long take",
+       "mins": 9,
+       "mood": "sea",
+       "words": 980
+      },
+      {
+       "n": "07",
+       "file": "07-putting-it-together-write-your-own-director-s-brie.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/07-putting-it-together-write-your-own-director-s-brie.md",
+       "title": "Putting it together: write your own director's brief",
+       "mins": 8,
+       "mood": "forest",
+       "words": 1070
+      },
+      {
+       "n": "08",
+       "file": "08-micro-expression-case-studies.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/08-micro-expression-case-studies.md",
+       "title": "Micro-Expression Case Studies: Reading the Face Like a Director",
+       "mins": 10,
+       "mood": "morning-mist",
+       "words": 704
+      },
+      {
+       "n": "09",
+       "file": "09-working-with-crew-and-departments.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/09-working-with-crew-and-departments.md",
+       "title": "Leading the Crew: DP, Designer, Composer and Editor",
+       "mins": 9,
+       "mood": "mountain",
+       "words": 793
+      },
+      {
+       "n": "10",
+       "file": "10-pacing-suspense-and-set-leadership.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/10-pacing-suspense-and-set-leadership.md",
+       "title": "Directing Tension, Rehearsal Discipline and Set Crises",
+       "mins": 9,
+       "mood": "desert",
+       "words": 843
+      },
+      {
+       "n": "11",
+       "file": "11-costume-production-design-hair-and-makeup.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/11-costume-production-design-hair-and-makeup.md",
+       "title": "Costume design, hair, makeup and visual character",
+       "mins": 4,
+       "mood": "",
+       "words": 719
+      },
+      {
+       "n": "12",
+       "file": "12-vfx-cgi-practical-effects-and-virtual-production.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/12-vfx-cgi-practical-effects-and-virtual-production.md",
+       "title": "VFX, CGI, practical effects, miniatures and performance capture",
+       "mins": 3,
+       "mood": "",
+       "words": 532
+      },
+      {
+       "n": "13",
+       "file": "13-kubrick-precision-and-physical-screen-craft.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/13-kubrick-precision-and-physical-screen-craft.md",
+       "title": "Stanley Kubrick precision & Tom Holland physical screen craft",
+       "mins": 3,
+       "mood": "",
+       "words": 527
+      },
+      {
+       "n": "14",
+       "file": "14-world-cinema-movements-and-sri-lankan-traditions.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/14-world-cinema-movements-and-sri-lankan-traditions.md",
+       "title": "World cinema movements, semiotics and Sri Lankan traditions",
+       "mins": 5,
+       "mood": "",
+       "words": 907
+      },
+      {
+       "n": "15",
+       "file": "15-directing-actors-rehearsal-design-and-playable-notes.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/15-directing-actors-rehearsal-design-and-playable-notes.md",
+       "title": "Directing actors, rehearsal design, and playable notes",
+       "mins": 24,
+       "mood": "paper",
+       "words": 584
+      },
+      {
+       "n": "16",
+       "file": "16-mise-en-scene-previs-coverage-and-set-leadership.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/16-mise-en-scene-previs-coverage-and-set-leadership.md",
+       "title": "Mise-en-scène, previsualization, coverage, and set leadership",
+       "mins": 26,
+       "mood": "paper",
+       "words": 600
+      },
+      {
+       "n": "17",
+       "file": "17-auteur-theory-debates-and-four-master-visual-systems.md",
+       "path": "content/courses/acting/08-directors-eyes/lessons/17-auteur-theory-debates-and-four-master-visual-systems.md",
+       "title": "Auteur theory debates and four master visual systems",
+       "mins": 28,
+       "mood": "paper",
+       "words": 586
+      }
+     ],
+     "labs": [
+      {
+       "n": "L01",
+       "file": "01-note-translation.md",
+       "path": "content/courses/acting/08-directors-eyes/labs/01-note-translation.md",
+       "title": "Lab 8A: Note translation",
+       "mins": 25,
+       "mood": "",
+       "words": 134
+      },
+      {
+       "n": "L02",
+       "file": "02-blocking-and-repeat.md",
+       "path": "content/courses/acting/08-directors-eyes/labs/02-blocking-and-repeat.md",
+       "title": "Lab 8B: Blocking and repeat",
+       "mins": 30,
+       "mood": "",
+       "words": 123
+      },
+      {
+       "n": "L03",
+       "file": "03-tone-swap.md",
+       "path": "content/courses/acting/08-directors-eyes/labs/03-tone-swap.md",
+       "title": "Lab 8C: Tone swap",
+       "mins": 20,
+       "mood": "",
+       "words": 103
+      },
+      {
+       "n": "L04",
+       "file": "04-the-director-s-brief.md",
+       "path": "content/courses/acting/08-directors-eyes/labs/04-the-director-s-brief.md",
+       "title": "Lab 8D: The director's brief",
+       "mins": 35,
+       "mood": "",
+       "words": 117
+      },
+      {
+       "n": "L05",
+       "file": "05-the-long-take.md",
+       "path": "content/courses/acting/08-directors-eyes/labs/05-the-long-take.md",
+       "title": "Lab 8E: The long take",
+       "mins": 30,
+       "mood": "",
+       "words": 123
+      },
+      {
+       "n": "L06",
+       "file": "06-micro-reaction-closeup-study.md",
+       "path": "content/courses/acting/08-directors-eyes/labs/06-micro-reaction-closeup-study.md",
+       "title": "Lab 8F: Micro-Reaction Close-Up Study",
+       "mins": 25,
+       "mood": "",
+       "words": 151
+      }
+     ],
+     "has": [
+      "level.md",
+      "resources.md",
+      "cards.txt",
+      "quiz.txt",
+      "gate.md"
+     ]
+    },
+    {
+     "n": "09",
+     "dir": "09-first-short-film",
+     "title": "Your First Short Film: Plan, Shoot and Finish",
+     "tagline": "Make something small, finish it, and learn from what you made.",
+     "lessons": [
+      {
+       "n": "01",
+       "file": "01-choose-a-film-you-can-actually-make.md",
+       "path": "content/courses/acting/09-first-short-film/lessons/01-choose-a-film-you-can-actually-make.md",
+       "title": "Choose a film you can actually make",
+       "mins": 9,
+       "mood": "sky",
+       "words": 972
+      },
+      {
+       "n": "02",
+       "file": "02-location-scouting-light-sound-and-permission.md",
+       "path": "content/courses/acting/09-first-short-film/lessons/02-location-scouting-light-sound-and-permission.md",
+       "title": "Location scouting: light, sound and permission",
+       "mins": 9,
+       "mood": "desert",
+       "words": 940
+      },
+      {
+       "n": "03",
+       "file": "03-the-shot-list-coverage-order-and-time.md",
+       "path": "content/courses/acting/09-first-short-film/lessons/03-the-shot-list-coverage-order-and-time.md",
+       "title": "The shot list: coverage, order and time",
+       "mins": 9,
+       "mood": "waterfall",
+       "words": 1192
+      },
+      {
+       "n": "04",
+       "file": "04-cinematography-with-a-phone-light-frame-and-sound.md",
+       "path": "content/courses/acting/09-first-short-film/lessons/04-cinematography-with-a-phone-light-frame-and-sound.md",
+       "title": "Cinematography with a phone: light, frame and sound",
+       "mins": 9,
+       "mood": "mountain",
+       "words": 970
+      },
+      {
+       "n": "05",
+       "file": "05-directing-and-acting-in-your-own-film.md",
+       "path": "content/courses/acting/09-first-short-film/lessons/05-directing-and-acting-in-your-own-film.md",
+       "title": "Directing, and acting in your own film",
+       "mins": 8,
+       "mood": "morning-mist",
+       "words": 861
+      },
+      {
+       "n": "06",
+       "file": "06-shoot-day-order-checks-and-keeping-calm.md",
+       "path": "content/courses/acting/09-first-short-film/lessons/06-shoot-day-order-checks-and-keeping-calm.md",
+       "title": "Shoot day: order, checks and keeping calm",
+       "mins": 8,
+       "mood": "green-fields",
+       "words": 886
+      },
+      {
+       "n": "07",
+       "file": "07-finish-it-edit-review-and-share.md",
+       "path": "content/courses/acting/09-first-short-film/lessons/07-finish-it-edit-review-and-share.md",
+       "title": "Finish it: edit, review and share",
+       "mins": 8,
+       "mood": "criterion-paper",
+       "words": 977
+      },
+      {
+       "n": "08",
+       "file": "08-script-breakdown-call-sheets-and-script-supervision.md",
+       "path": "content/courses/acting/09-first-short-film/lessons/08-script-breakdown-call-sheets-and-script-supervision.md",
+       "title": "Script breakdown, call sheets and script supervision",
+       "mins": 3,
+       "mood": "",
+       "words": 533
+      },
+      {
+       "n": "09",
+       "file": "09-film-budgets-line-producing-and-low-budget-gear.md",
+       "path": "content/courses/acting/09-first-short-film/lessons/09-film-budgets-line-producing-and-low-budget-gear.md",
+       "title": "Film budgets, line producing and smart gear brands",
+       "mins": 3,
+       "mood": "",
+       "words": 630
+      },
+      {
+       "n": "10",
+       "file": "10-nine-project-progressive-production-ladder.md",
+       "path": "content/courses/acting/09-first-short-film/lessons/10-nine-project-progressive-production-ladder.md",
+       "title": "The nine-project progressive production ladder",
+       "mins": 24,
+       "mood": "paper",
+       "words": 543
+      },
+      {
+       "n": "11",
+       "file": "11-production-paperwork-templates-call-sheet-budget-risk.md",
+       "path": "content/courses/acting/09-first-short-film/lessons/11-production-paperwork-templates-call-sheet-budget-risk.md",
+       "title": "Production paperwork templates: breakdown, call sheet, budget, and risk",
+       "mins": 26,
+       "mood": "paper",
+       "words": 577
+      },
+      {
+       "n": "12",
+       "file": "12-post-production-workflow-qc-and-archiving.md",
+       "path": "content/courses/acting/09-first-short-film/lessons/12-post-production-workflow-qc-and-archiving.md",
+       "title": "Post-production workflow, QC, and long-term archiving",
+       "mins": 22,
+       "mood": "paper",
+       "words": 628
+      }
+     ],
+     "labs": [
+      {
+       "n": "L01",
+       "file": "01-scout-and-choose.md",
+       "path": "content/courses/acting/09-first-short-film/labs/01-scout-and-choose.md",
+       "title": "Lab 9A: Scout and choose",
+       "mins": 40,
+       "mood": "",
+       "words": 136
+      },
+      {
+       "n": "L02",
+       "file": "02-shot-list-and-schedule.md",
+       "path": "content/courses/acting/09-first-short-film/labs/02-shot-list-and-schedule.md",
+       "title": "Lab 9B: Shot list and schedule",
+       "mins": 40,
+       "mood": "",
+       "words": 123
+      },
+      {
+       "n": "L03",
+       "file": "03-light-frame-and-sound-test.md",
+       "path": "content/courses/acting/09-first-short-film/labs/03-light-frame-and-sound-test.md",
+       "title": "Lab 9C: Light, frame and sound test",
+       "mins": 30,
+       "mood": "",
+       "words": 149
+      },
+      {
+       "n": "L04",
+       "file": "04-shoot-the-film.md",
+       "path": "content/courses/acting/09-first-short-film/labs/04-shoot-the-film.md",
+       "title": "Lab 9D: Shoot the film",
+       "mins": 120,
+       "mood": "",
+       "words": 134
+      },
+      {
+       "n": "L05",
+       "file": "05-edit-review-and-score.md",
+       "path": "content/courses/acting/09-first-short-film/labs/05-edit-review-and-score.md",
+       "title": "Lab 9E: Edit, review and score",
+       "mins": 60,
+       "mood": "",
+       "words": 156
+      },
+      {
+       "n": "L06",
+       "file": "06-second-version.md",
+       "path": "content/courses/acting/09-first-short-film/labs/06-second-version.md",
+       "title": "Lab 9F: Second version",
+       "mins": 40,
+       "mood": "",
+       "words": 92
+      }
+     ],
+     "has": [
+      "level.md",
+      "resources.md",
+      "cards.txt",
+      "quiz.txt",
+      "gate.md"
+     ]
+    },
+    {
+     "n": "10",
+     "dir": "10-craft-business-audience",
+     "title": "Camera, Light, Music, Money & Fans",
+     "tagline": "The cross-disciplinary toolkit that separates famous actors and auteurs from amateurs.",
+     "lessons": [
+      {
+       "n": "01",
+       "file": "01-camera-and-lens-literacy-for-actors-and-directors.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/01-camera-and-lens-literacy-for-actors-and-directors.md",
+       "title": "Camera and lens literacy for actors and directors",
+       "mins": 8,
+       "mood": "sea",
+       "words": 607
+      },
+      {
+       "n": "02",
+       "file": "02-lighting-setups-that-shape-emotion-without-expensi.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/02-lighting-setups-that-shape-emotion-without-expensi.md",
+       "title": "Lighting setups that shape emotion without expensive gear",
+       "mins": 8,
+       "mood": "golden-hour",
+       "words": 606
+      },
+      {
+       "n": "03",
+       "file": "03-music-score-and-sound-psychology-in-cinema.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/03-music-score-and-sound-psychology-in-cinema.md",
+       "title": "Music, score, and sound psychology in cinema",
+       "mins": 8,
+       "mood": "morning-mist",
+       "words": 595
+      },
+      {
+       "n": "04",
+       "file": "04-film-business-budgets-and-how-movies-actually-make.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/04-film-business-budgets-and-how-movies-actually-make.md",
+       "title": "Film business, budgets, and how movies actually make money",
+       "mins": 8,
+       "mood": "mountain",
+       "words": 529
+      },
+      {
+       "n": "05",
+       "file": "05-case-study-k-pop-fan-ecosystems-and-modern-audienc.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/05-case-study-k-pop-fan-ecosystems-and-modern-audienc.md",
+       "title": "Case Study: K-Pop fan ecosystems and modern audience building",
+       "mins": 8,
+       "mood": "forest",
+       "words": 582
+      },
+      {
+       "n": "06",
+       "file": "06-case-studies-a24-indie-taste-vs-nolan-theatrical-s.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/06-case-studies-a24-indie-taste-vs-nolan-theatrical-s.md",
+       "title": "Case Studies: A24 indie taste vs. Nolan theatrical spectacle",
+       "mins": 8,
+       "mood": "desert",
+       "words": 619
+      },
+      {
+       "n": "07",
+       "file": "07-reading-audience-charts-retention-curves-and-caree.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/07-reading-audience-charts-retention-curves-and-caree.md",
+       "title": "Reading audience charts, retention curves, and career metrics",
+       "mins": 8,
+       "mood": "waterfall",
+       "words": 501
+      },
+      {
+       "n": "08",
+       "file": "08-agents-managers-contracts-and-unions.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/08-agents-managers-contracts-and-unions.md",
+       "title": "Agents, Managers, Contracts and Unions",
+       "mins": 9,
+       "mood": "sky",
+       "words": 686
+      },
+      {
+       "n": "09",
+       "file": "09-on-set-safety-intimacy-and-stunt-protocols.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/09-on-set-safety-intimacy-and-stunt-protocols.md",
+       "title": "On-Set Safety: Intimacy Coordinators, Stunts and Boundaries",
+       "mins": 8,
+       "mood": "green-fields",
+       "words": 607
+      },
+      {
+       "n": "10",
+       "file": "10-voiceover-mocap-and-modern-acting.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/10-voiceover-mocap-and-modern-acting.md",
+       "title": "Modern Frontiers: Voiceover, ADR, Motion Capture and LED Volumes",
+       "mins": 9,
+       "mood": "criterion-paper",
+       "words": 709
+      },
+      {
+       "n": "11",
+       "file": "11-pitch-it-in-one-page.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/11-pitch-it-in-one-page.md",
+       "title": "Pitch it in one page: logline, look and audience",
+       "mins": 9,
+       "mood": "",
+       "words": 535
+      },
+      {
+       "n": "12",
+       "file": "12-film-festivals-awards-shows-and-submissions.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/12-film-festivals-awards-shows-and-submissions.md",
+       "title": "Film festivals, awards shows and submissions",
+       "mins": 4,
+       "mood": "",
+       "words": 881
+      },
+      {
+       "n": "13",
+       "file": "13-press-interviews-and-your-public-voice.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/13-press-interviews-and-your-public-voice.md",
+       "title": "Press, interviews and your public voice",
+       "mins": 3,
+       "mood": "",
+       "words": 565
+      },
+      {
+       "n": "14",
+       "file": "14-stamina-movement-basics-and-career-longevity.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/14-stamina-movement-basics-and-career-longevity.md",
+       "title": "Stamina, movement basics and career longevity",
+       "mins": 3,
+       "mood": "",
+       "words": 567
+      },
+      {
+       "n": "15",
+       "file": "15-lives-of-the-masters-actor-and-director-biographies.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/15-lives-of-the-masters-actor-and-director-biographies.md",
+       "title": "Lives of the masters: 15 actors & 15 directors as craft stories",
+       "mins": 7,
+       "mood": "",
+       "words": 1377
+      },
+      {
+       "n": "16",
+       "file": "16-music-clearance-residuals-and-likeness-rights.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/16-music-clearance-residuals-and-likeness-rights.md",
+       "title": "Music clearance, residuals and AI/likeness rights",
+       "mins": 4,
+       "mood": "",
+       "words": 742
+      },
+      {
+       "n": "17",
+       "file": "17-franchises-sequels-and-world-building-arcs.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/17-franchises-sequels-and-world-building-arcs.md",
+       "title": "Franchises, sequels and cinematic universe flow",
+       "mins": 2,
+       "mood": "",
+       "words": 412
+      },
+      {
+       "n": "18",
+       "file": "18-how-hollywood-casting-and-oscars-really-work.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/18-how-hollywood-casting-and-oscars-really-work.md",
+       "title": "Hollywood casting, breakdown networks and what the Oscars reward",
+       "mins": 2,
+       "mood": "",
+       "words": 500
+      },
+      {
+       "n": "19",
+       "file": "19-great-films-that-failed-and-why.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/19-great-films-that-failed-and-why.md",
+       "title": "Great films that failed at the box office — and why",
+       "mins": 2,
+       "mood": "",
+       "words": 471
+      },
+      {
+       "n": "20",
+       "file": "20-hollywood-networking-social-media-and-star-life.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/20-hollywood-networking-social-media-and-star-life.md",
+       "title": "Hollywood networking, social media presence and celebrity life",
+       "mins": 4,
+       "mood": "",
+       "words": 890
+      },
+      {
+       "n": "21",
+       "file": "21-studios-labels-festivals-and-global-cinema.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/21-studios-labels-festivals-and-global-cinema.md",
+       "title": "Major studios, animation houses, festivals and global cinema brands",
+       "mins": 3,
+       "mood": "",
+       "words": 508
+      },
+      {
+       "n": "22",
+       "file": "22-modern-industry-debates-representation-and-culture.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/22-modern-industry-debates-representation-and-culture.md",
+       "title": "Modern industry debates: representation, backlash and real outcomes",
+       "mins": 3,
+       "mood": "",
+       "words": 510
+      },
+      {
+       "n": "23",
+       "file": "23-capstone-feature-film-roadmap.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/23-capstone-feature-film-roadmap.md",
+       "title": "Capstone feature film roadmap: development to release",
+       "mins": 4,
+       "mood": "",
+       "words": 886
+      },
+      {
+       "n": "24",
+       "file": "24-financing-recoupment-and-international-coproduction.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/24-financing-recoupment-and-international-coproduction.md",
+       "title": "Film financing, recoupment and international co-production",
+       "mins": 2,
+       "mood": "",
+       "words": 475
+      },
+      {
+       "n": "25",
+       "file": "25-global-film-history-eras-and-movements.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/25-global-film-history-eras-and-movements.md",
+       "title": "Global film history: eras, movements, and cross-border cinema",
+       "mins": 28,
+       "mood": "paper",
+       "words": 585
+      },
+      {
+       "n": "26",
+       "file": "26-major-film-theory-schools-and-critical-lenses.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/26-major-film-theory-schools-and-critical-lenses.md",
+       "title": "Major film theory schools and critical lenses",
+       "mins": 26,
+       "mood": "paper",
+       "words": 566
+      },
+      {
+       "n": "27",
+       "file": "27-supporting-humanities-science-and-systems-literacy.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/27-supporting-humanities-science-and-systems-literacy.md",
+       "title": "Supporting humanities, science, and systems literacy",
+       "mins": 22,
+       "mood": "paper",
+       "words": 409
+      },
+      {
+       "n": "28",
+       "file": "28-final-mastery-capstones-and-source-integrity-policy.md",
+       "path": "content/courses/acting/10-craft-business-audience/lessons/28-final-mastery-capstones-and-source-integrity-policy.md",
+       "title": "Final mastery capstones, 20-point rubrics, and source integrity",
+       "mins": 24,
+       "mood": "paper",
+       "words": 573
+      }
+     ],
+     "labs": [
+      {
+       "n": "L01",
+       "file": "01-lens-lighting-comparison-shoot.md",
+       "path": "content/courses/acting/10-craft-business-audience/labs/01-lens-lighting-comparison-shoot.md",
+       "title": "Lab 10A: Lens & Lighting Comparison Shoot",
+       "mins": 30,
+       "mood": "",
+       "words": 91
+      },
+      {
+       "n": "L02",
+       "file": "02-silence-vs-score-experiment.md",
+       "path": "content/courses/acting/10-craft-business-audience/labs/02-silence-vs-score-experiment.md",
+       "title": "Lab 10B: Silence vs. Score Experiment",
+       "mins": 25,
+       "mood": "",
+       "words": 84
+      },
+      {
+       "n": "L03",
+       "file": "03-one-page-micro-short-budget-waterfall.md",
+       "path": "content/courses/acting/10-craft-business-audience/labs/03-one-page-micro-short-budget-waterfall.md",
+       "title": "Lab 10C: One-Page Micro-Short Budget & Waterfall",
+       "mins": 20,
+       "mood": "",
+       "words": 87
+      },
+      {
+       "n": "L04",
+       "file": "04-build-a-k-pop-inspired-release-era.md",
+       "path": "content/courses/acting/10-craft-business-audience/labs/04-build-a-k-pop-inspired-release-era.md",
+       "title": "Lab 10D: Build a K-Pop-Inspired Release Era",
+       "mins": 25,
+       "mood": "",
+       "words": 84
+      },
+      {
+       "n": "L05",
+       "file": "05-directors-lookbook-and-call-sheet.md",
+       "path": "content/courses/acting/10-craft-business-audience/labs/05-directors-lookbook-and-call-sheet.md",
+       "title": "Lab 10E: One-Page Lookbook & Micro Call Sheet",
+       "mins": 30,
+       "mood": "",
+       "words": 129
+      }
+     ],
+     "has": [
+      "level.md",
+      "resources.md",
+      "cards.txt",
+      "quiz.txt",
+      "gate.md"
+     ]
+    }
+   ]
+  }
+ ],
+ "films": [
+  {
+   "slug": "12-angry-men",
+   "title": "12 Angry Men",
+   "year": "1957",
+   "director": "Sidney Lumet",
+   "country": "USA",
+   "concepts": [
+    "blocking",
+    "lens height",
+    "ensemble listening"
+   ],
+   "lessons": [
+    "acting/08/01",
+    "acting/02/05"
+   ],
+   "path": "content/library/films/12-angry-men.md",
+   "words": 258
+  },
+  {
+   "slug": "battleship-potemkin",
+   "title": "Battleship Potemkin",
+   "year": "1925",
+   "director": "Sergei Eisenstein",
+   "country": "Soviet Union",
+   "concepts": [
+    "Soviet montage",
+    "rhythmic cutting",
+    "silent cinema"
+   ],
+   "lessons": [
+    "acting/07/04",
+    "acting/07/01",
+    "acting/00/11"
+   ],
+   "path": "content/library/films/battleship-potemkin.md",
+   "words": 287
+  },
+  {
+   "slug": "before-sunrise",
+   "title": "Before Sunrise",
+   "year": "1995",
+   "director": "Richard Linklater",
+   "country": "USA",
+   "concepts": [
+    "subtext",
+    "naturalistic dialogue",
+    "long takes"
+   ],
+   "lessons": [
+    "acting/04/03",
+    "acting/04/04"
+   ],
+   "path": "content/library/films/before-sunrise.md",
+   "words": 256
+  },
+  {
+   "slug": "bicycle-thieves",
+   "title": "Bicycle Thieves",
+   "year": "1948",
+   "director": "Vittorio De Sica",
+   "country": "Italy",
+   "concepts": [
+    "Italian neorealism",
+    "non-professional acting",
+    "location shooting"
+   ],
+   "lessons": [
+    "acting/03/01",
+    "acting/08/01",
+    "acting/00/11"
+   ],
+   "path": "content/library/films/bicycle-thieves.md",
+   "words": 295
+  },
+  {
+   "slug": "breathless",
+   "title": "Breathless",
+   "year": "1960",
+   "director": "Jean-Luc Godard",
+   "country": "France",
+   "concepts": [
+    "French New Wave",
+    "jump cuts",
+    "handheld camera"
+   ],
+   "lessons": [
+    "acting/07/04",
+    "acting/07/01",
+    "acting/08/01"
+   ],
+   "path": "content/library/films/breathless.md",
+   "words": 284
+  },
+  {
+   "slug": "city-of-god",
+   "title": "City of God",
+   "year": "2002",
+   "director": "Fernando Meirelles & Kátia Lund",
+   "country": "Brazil",
+   "concepts": [
+    "kinetic editing",
+    "ensemble storytelling",
+    "nonlinear structure"
+   ],
+   "lessons": [
+    "acting/07/04",
+    "acting/06/01",
+    "acting/08/01"
+   ],
+   "path": "content/library/films/city-of-god.md",
+   "words": 279
+  },
+  {
+   "slug": "death-on-a-full-moon-day",
+   "title": "Death on a Full Moon Day (Purahanda Kaluwara)",
+   "year": "1997",
+   "director": "Prasanna Vithanage",
+   "country": "Sri Lanka",
+   "concepts": [
+    "faith in the scene",
+    "subtext",
+    "tone"
+   ],
+   "lessons": [
+    "acting/02/02",
+    "acting/04/03",
+    "acting/08/04"
+   ],
+   "path": "content/library/films/death-on-a-full-moon-day.md",
+   "words": 255
+  },
+  {
+   "slug": "drive",
+   "title": "Drive",
+   "year": "2011",
+   "director": "Nicolas Winding Refn",
+   "country": "USA",
+   "concepts": [
+    "silence",
+    "focus",
+    "economy"
+   ],
+   "lessons": [
+    "acting/01/05",
+    "acting/07/05"
+   ],
+   "path": "content/library/films/drive.md",
+   "words": 229
+  },
+  {
+   "slug": "everything-everywhere-all-at-once",
+   "title": "Everything Everywhere All at Once",
+   "year": "2022",
+   "director": "Daniel Kwan and Daniel Scheinert",
+   "country": "USA",
+   "concepts": [
+    "tonal range",
+    "independent film",
+    "awards campaigns"
+   ],
+   "lessons": [
+    "acting/10/04",
+    "acting/10/06"
+   ],
+   "path": "content/library/films/everything-everywhere-all-at-once.md",
+   "words": 269
+  },
+  {
+   "slug": "her",
+   "title": "Her",
+   "year": "2013",
+   "director": "Spike Jonze",
+   "country": "USA",
+   "concepts": [
+    "acting opposite a voice",
+    "close-ups",
+    "shallow depth"
+   ],
+   "lessons": [
+    "acting/03/04",
+    "acting/10/10"
+   ],
+   "path": "content/library/films/her.md",
+   "words": 283
+  },
+  {
+   "slug": "in-the-mood-for-love",
+   "title": "In the Mood for Love",
+   "year": "2000",
+   "director": "Wong Kar-wai",
+   "country": "Hong Kong",
+   "concepts": [
+    "colour",
+    "restraint",
+    "slow motion"
+   ],
+   "lessons": [
+    "acting/07/04",
+    "acting/07/03"
+   ],
+   "path": "content/library/films/in-the-mood-for-love.md",
+   "words": 253
+  },
+  {
+   "slug": "mad-max-fury-road",
+   "title": "Mad Max: Fury Road",
+   "year": "2015",
+   "director": "George Miller",
+   "country": "Australia/USA",
+   "concepts": [
+    "camera movement",
+    "clear action",
+    "editing"
+   ],
+   "lessons": [
+    "acting/07/01",
+    "acting/07/02"
+   ],
+   "path": "content/library/films/mad-max-fury-road.md",
+   "words": 236
+  },
+  {
+   "slug": "marriage-story",
+   "title": "Marriage Story",
+   "year": "2019",
+   "director": "Noah Baumbach",
+   "country": "USA",
+   "concepts": [
+    "listening",
+    "adaptation",
+    "long scenes"
+   ],
+   "lessons": [
+    "acting/02/04",
+    "acting/02/05"
+   ],
+   "path": "content/library/films/marriage-story.md",
+   "words": 271
+  },
+  {
+   "slug": "memories-of-murder",
+   "title": "Memories of Murder",
+   "year": "2003",
+   "director": "Bong Joon-ho",
+   "country": "South Korea",
+   "concepts": [
+    "tone shifts",
+    "staging",
+    "final close-up"
+   ],
+   "lessons": [
+    "acting/08/06",
+    "acting/10/15"
+   ],
+   "path": "content/library/films/memories-of-murder.md",
+   "words": 197
+  },
+  {
+   "slug": "moonlight",
+   "title": "Moonlight",
+   "year": "2016",
+   "director": "Barry Jenkins",
+   "country": "USA",
+   "concepts": [
+    "close-ups",
+    "eyelines",
+    "continuity of character"
+   ],
+   "lessons": [
+    "acting/03/01",
+    "acting/03/04"
+   ],
+   "path": "content/library/films/moonlight.md",
+   "words": 273
+  },
+  {
+   "slug": "nidhanaya",
+   "title": "Nidhanaya",
+   "year": "1972",
+   "director": "Lester James Peries",
+   "country": "Sri Lanka",
+   "concepts": [
+    "psychological tragedy",
+    "Sri Lankan cinema",
+    "chiaroscuro framing"
+   ],
+   "lessons": [
+    "acting/08/01",
+    "acting/06/09",
+    "acting/10/21"
+   ],
+   "path": "content/library/films/nidhanaya.md",
+   "words": 280
+  },
+  {
+   "slug": "oppenheimer",
+   "title": "Oppenheimer",
+   "year": "2023",
+   "director": "Christopher Nolan",
+   "country": "USA/UK",
+   "concepts": [
+    "score",
+    "sound design",
+    "large-format cinema"
+   ],
+   "lessons": [
+    "acting/10/03",
+    "acting/10/06"
+   ],
+   "path": "content/library/films/oppenheimer.md",
+   "words": 218
+  },
+  {
+   "slug": "parasite",
+   "title": "Parasite",
+   "year": "2019",
+   "director": "Bong Joon-ho",
+   "country": "South Korea",
+   "concepts": [
+    "subtext",
+    "blocking",
+    "production design"
+   ],
+   "lessons": [
+    "acting/06/04",
+    "acting/08/03",
+    "acting/08/05"
+   ],
+   "path": "content/library/films/parasite.md",
+   "words": 257
+  },
+  {
+   "slug": "past-lives",
+   "title": "Past Lives",
+   "year": "2023",
+   "director": "Celine Song",
+   "country": "USA/South Korea",
+   "concepts": [
+    "subtext",
+    "framing distance",
+    "restraint"
+   ],
+   "lessons": [
+    "acting/06/02",
+    "acting/02/04"
+   ],
+   "path": "content/library/films/past-lives.md",
+   "words": 238
+  },
+  {
+   "slug": "pather-panchali",
+   "title": "Pather Panchali",
+   "year": "1955",
+   "director": "Satyajit Ray",
+   "country": "India",
+   "concepts": [
+    "non-professional actors",
+    "observation",
+    "location"
+   ],
+   "lessons": [
+    "acting/02/02",
+    "acting/09/02"
+   ],
+   "path": "content/library/films/pather-panchali.md",
+   "words": 234
+  },
+  {
+   "slug": "persona",
+   "title": "Persona",
+   "year": "1966",
+   "director": "Ingmar Bergman",
+   "country": "Sweden",
+   "concepts": [
+    "psychological modernism",
+    "close-up framing",
+    "identity"
+   ],
+   "lessons": [
+    "acting/03/01",
+    "acting/08/01",
+    "acting/06/09"
+   ],
+   "path": "content/library/films/persona.md",
+   "words": 299
+  },
+  {
+   "slug": "rashomon",
+   "title": "Rashomon",
+   "year": "1950",
+   "director": "Akira Kurosawa",
+   "country": "Japan",
+   "concepts": [
+    "unreliable narration",
+    "multiple perspectives",
+    "weather as mood"
+   ],
+   "lessons": [
+    "acting/06/01",
+    "acting/06/09",
+    "acting/08/01"
+   ],
+   "path": "content/library/films/rashomon.md",
+   "words": 298
+  },
+  {
+   "slug": "rear-window",
+   "title": "Rear Window",
+   "year": "1954",
+   "director": "Alfred Hitchcock",
+   "country": "USA",
+   "concepts": [
+    "point of view",
+    "shot and reaction",
+    "staging in one location"
+   ],
+   "lessons": [
+    "acting/08/06",
+    "acting/03/04"
+   ],
+   "path": "content/library/films/rear-window.md",
+   "words": 235
+  },
+  {
+   "slug": "rekava",
+   "title": "Rekava",
+   "year": "1956",
+   "director": "Lester James Peries",
+   "country": "Sri Lanka",
+   "concepts": [
+    "location filming",
+    "restraint",
+    "natural light"
+   ],
+   "lessons": [
+    "acting/07/04",
+    "acting/09/02"
+   ],
+   "path": "content/library/films/rekava.md",
+   "words": 211
+  },
+  {
+   "slug": "stalker",
+   "title": "Stalker",
+   "year": "1979",
+   "director": "Andrei Tarkovsky",
+   "country": "Soviet Union",
+   "concepts": [
+    "poetic cinema",
+    "long take",
+    "ambient sound design"
+   ],
+   "lessons": [
+    "acting/07/04",
+    "acting/07/11",
+    "acting/08/01"
+   ],
+   "path": "content/library/films/stalker.md",
+   "words": 299
+  },
+  {
+   "slug": "tangerine",
+   "title": "Tangerine",
+   "year": "2015",
+   "director": "Sean Baker",
+   "country": "USA",
+   "concepts": [
+    "phone filmmaking",
+    "natural light",
+    "first-time actors"
+   ],
+   "lessons": [
+    "acting/09/01",
+    "acting/09/04"
+   ],
+   "path": "content/library/films/tangerine.md",
+   "words": 234
+  },
+  {
+   "slug": "the-godfather",
+   "title": "The Godfather",
+   "year": "1972",
+   "director": "Francis Ford Coppola",
+   "country": "USA",
+   "concepts": [
+    "character arc",
+    "cross-cutting",
+    "low-key light"
+   ],
+   "lessons": [
+    "acting/06/02",
+    "acting/07/02",
+    "acting/07/04"
+   ],
+   "path": "content/library/films/the-godfather.md",
+   "words": 260
+  },
+  {
+   "slug": "tokyo-story",
+   "title": "Tokyo Story",
+   "year": "1953",
+   "director": "Yasujirō Ozu",
+   "country": "Japan",
+   "concepts": [
+    "stillness",
+    "low camera",
+    "quiet grief"
+   ],
+   "lessons": [
+    "acting/01/06",
+    "acting/00/08"
+   ],
+   "path": "content/library/films/tokyo-story.md",
+   "words": 272
+  },
+  {
+   "slug": "touki-bouki",
+   "title": "Touki Bouki",
+   "year": "1973",
+   "director": "Djibril Diop Mambéty",
+   "country": "Senegal",
+   "concepts": [
+    "African cinema",
+    "avant-garde rhythm",
+    "sound juxtaposition"
+   ],
+   "lessons": [
+    "acting/07/04",
+    "acting/07/11",
+    "acting/10/21"
+   ],
+   "path": "content/library/films/touki-bouki.md",
+   "words": 273
+  },
+  {
+   "slug": "whiplash",
+   "title": "Whiplash",
+   "year": "2014",
+   "director": "Damien Chazelle",
+   "country": "USA",
+   "concepts": [
+    "objectives",
+    "obstacles",
+    "editing rhythm"
+   ],
+   "lessons": [
+    "acting/02/01",
+    "acting/07/02"
+   ],
+   "path": "content/library/films/whiplash.md",
+   "words": 258
+  }
+ ],
+ "images": [
+  {
+   "file": "Clapperboard.jpg",
+   "title": "Clapperboard",
+   "page": "https://commons.wikimedia.org/wiki/File:Clapperboard.jpg"
+  },
+  {
+   "file": "C. Stanislavsky (i.e., Konstantin Stanislavsky, director of the Moscow Art Theatre) (LOC).jpg",
+   "title": "C. Stanislavsky (i.e., Konstantin Stanislavsky, director of the Moscow Art Theatre) (LOC)",
+   "page": "https://commons.wikimedia.org/wiki/File:C._Stanislavsky_(i.e.,_Konstantin_Stanislavsky,_director_of_the_Moscow_Art_Theatre)_(LOC).jpg"
+  },
+  {
+   "file": "Writing in a journal (Unsplash).jpg",
+   "title": "Writing in a journal (Unsplash)",
+   "page": "https://commons.wikimedia.org/wiki/File:Writing_in_a_journal_(Unsplash).jpg"
+  },
+  {
+   "file": "The rule of thirds (8736928719).jpg",
+   "title": "The rule of thirds (8736928719)",
+   "page": "https://commons.wikimedia.org/wiki/File:The_rule_of_thirds_(8736928719).jpg"
+  },
+  {
+   "file": "Arriflex 16SR-3.jpg",
+   "title": "Arriflex 16SR-3",
+   "page": "https://commons.wikimedia.org/wiki/File:Arriflex_16SR-3.jpg"
+  },
+  {
+   "file": "Clapperboard (10152955386).jpg",
+   "title": "Clapperboard (10152955386)",
+   "page": "https://commons.wikimedia.org/wiki/File:Clapperboard_(10152955386).jpg"
+  },
+  {
+   "file": "Screenplay (8649765020).jpg",
+   "title": "Screenplay (8649765020)",
+   "page": "https://commons.wikimedia.org/wiki/File:Screenplay_(8649765020).jpg"
+  },
+  {
+   "file": "Arriflex 16SR-3 (2).jpg",
+   "title": "Arriflex 16SR-3 (2)",
+   "page": "https://commons.wikimedia.org/wiki/File:Arriflex_16SR-3_(2).jpg"
+  },
+  {
+   "file": "Steadicam (Colmar).jpg",
+   "title": "Steadicam (Colmar)",
+   "page": "https://commons.wikimedia.org/wiki/File:Steadicam_(Colmar).jpg"
+  },
+  {
+   "file": "Film editing table (5201693172).jpg",
+   "title": "Film editing table (5201693172)",
+   "page": "https://commons.wikimedia.org/wiki/File:Film_editing_table_(5201693172).jpg"
+  },
+  {
+   "file": "Experiments with studio lighting (8734638692).jpg",
+   "title": "Experiments with studio lighting (8734638692)",
+   "page": "https://commons.wikimedia.org/wiki/File:Experiments_with_studio_lighting_(8734638692).jpg"
+  },
+  {
+   "file": "Rembrandt - Self-Portrait - WGA19206.jpg",
+   "title": "Rembrandt - Self-Portrait - WGA19206",
+   "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Self-Portrait_-_WGA19206.jpg"
+  },
+  {
+   "file": "Microphone and stand at Audio Mix House, Studio B (13430490054).jpg",
+   "title": "Microphone and stand at Audio Mix House, Studio B (13430490054)",
+   "page": "https://commons.wikimedia.org/wiki/File:Microphone_and_stand_at_Audio_Mix_House,_Studio_B_(13430490054).jpg"
+  },
+  {
+   "file": "ARRI ALEXA Mini LF with NiSi AUREUS PRIME 50mm T1.4 20250517131829.jpg",
+   "title": "ARRI ALEXA Mini LF with NiSi AUREUS PRIME 50mm T1.4 20250517131829",
+   "page": "https://commons.wikimedia.org/wiki/File:ARRI_ALEXA_Mini_LF_with_NiSi_AUREUS_PRIME_50mm_T1.4_20250517131829.jpg"
+  },
+  {
+   "file": "Colortran Fresnel.JPG",
+   "title": "Colortran Fresnel",
+   "page": "https://commons.wikimedia.org/wiki/File:Colortran_Fresnel.JPG"
+  },
+  {
+   "file": "Photographic studio setup.jpg",
+   "title": "Photographic studio setup",
+   "page": "https://commons.wikimedia.org/wiki/File:Photographic_studio_setup.jpg"
+  },
+  {
+   "file": "Stanley Kubrick in Dr. Strangelove Trailer (4).jpg",
+   "title": "Stanley Kubrick in Dr. Strangelove Trailer (4)",
+   "page": "https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_in_Dr._Strangelove_Trailer_(4).jpg"
+  },
+  {
+   "file": "TomHolland-byPhilipRomano.jpg",
+   "title": "TomHolland-byPhilipRomano",
+   "page": "https://commons.wikimedia.org/wiki/File:TomHolland-byPhilipRomano.jpg"
+  },
+  {
+   "file": "Storyboard Number 2 (31266223252).jpg",
+   "title": "Storyboard Number 2 (31266223252)",
+   "page": "https://commons.wikimedia.org/wiki/File:Storyboard_Number_2_(31266223252).jpg"
+  },
+  {
+   "file": "Clapperboard of \"Black Thursday\".jpg",
+   "title": "Clapperboard of \"Black Thursday\"",
+   "page": "https://commons.wikimedia.org/wiki/File:Clapperboard_of_%22Black_Thursday%22.jpg"
+  },
+  {
+   "file": "Colour grading with Scratch (18000309972).jpg",
+   "title": "Colour grading with Scratch (18000309972)",
+   "page": "https://commons.wikimedia.org/wiki/File:Colour_grading_with_Scratch_(18000309972).jpg"
+  },
+  {
+   "file": "Movie Theater, Hearst Castle, San Simeon, CA (53849086582).jpg",
+   "title": "Movie Theater, Hearst Castle, San Simeon, CA (53849086582)",
+   "page": "https://commons.wikimedia.org/wiki/File:Movie_Theater,_Hearst_Castle,_San_Simeon,_CA_(53849086582).jpg"
+  },
+  {
+   "file": "Planet Plus One (Movie theater).jpg",
+   "title": "Planet Plus One (Movie theater)",
+   "page": "https://commons.wikimedia.org/wiki/File:Planet_Plus_One_(Movie_theater).jpg"
+  },
+  {
+   "file": "2025 01 27 Sundance Film Festival-10 Full.jpg",
+   "title": "2025 01 27 Sundance Film Festival-10 Full",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_01_27_Sundance_Film_Festival-10_Full.jpg"
+  },
+  {
+   "file": "Démonstration de \"motion capture\" (Futur en Seine, pavillon de lArsenal) (3585399745).jpg",
+   "title": "Démonstration de \"motion capture\" (Futur en Seine, pavillon de lArsenal) (3585399745)",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%A9monstration_de_%22motion_capture%22_(Futur_en_Seine,_pavillon_de_lArsenal)_(3585399745).jpg"
+  },
+  {
+   "file": "Andrew Garfield at the 2026 New York Film Festival-18.jpg",
+   "title": "Andrew Garfield at the 2026 New York Film Festival-18",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg"
+  },
+  {
+   "file": "12 Angry Men (1957 film poster).jpg",
+   "title": "12 Angry Men (1957 film poster)",
+   "page": "https://commons.wikimedia.org/wiki/File:12_Angry_Men_(1957_film_poster).jpg"
+  },
+  {
+   "file": "George Voskovec in \"12 Angry Men\" (1957 film).jpg",
+   "title": "George Voskovec in \"12 Angry Men\" (1957 film)",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Voskovec_in_%2212_Angry_Men%22_(1957_film).jpg"
+  },
+  {
+   "file": "Richard Linklater after the press conference for \"Before Midnight\".jpg",
+   "title": "Richard Linklater after the press conference for \"Before Midnight\"",
+   "page": "https://commons.wikimedia.org/wiki/File:Richard_Linklater_after_the_press_conference_for_%22Before_Midnight%22.jpg"
+  },
+  {
+   "file": "Nicolas Winding Refn.jpg",
+   "title": "Nicolas Winding Refn",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Winding_Refn.jpg"
+  },
+  {
+   "file": "Michelle Yeoh (6145643057).jpg",
+   "title": "Michelle Yeoh (6145643057)",
+   "page": "https://commons.wikimedia.org/wiki/File:Michelle_Yeoh_(6145643057).jpg"
+  },
+  {
+   "file": "Her Premiere NYFF 2013.jpg",
+   "title": "Her Premiere NYFF 2013",
+   "page": "https://commons.wikimedia.org/wiki/File:Her_Premiere_NYFF_2013.jpg"
+  },
+  {
+   "file": "Wong Kar-Wai's portrait, Avenue of Stars.jpg",
+   "title": "Wong Kar-Wai's portrait, Avenue of Stars",
+   "page": "https://commons.wikimedia.org/wiki/File:Wong_Kar-Wai%27s_portrait,_Avenue_of_Stars.jpg"
+  },
+  {
+   "file": "George Miller while filming Fury Road (cropped).jpg",
+   "title": "George Miller while filming Fury Road (cropped)",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Miller_while_filming_Fury_Road_(cropped).jpg"
+  },
+  {
+   "file": "Adam Driver MFF 2026.jpg",
+   "title": "Adam Driver MFF 2026",
+   "page": "https://commons.wikimedia.org/wiki/File:Adam_Driver_MFF_2026.jpg"
+  },
+  {
+   "file": "Barry Jenkins with Andre Holland and Ashton Sanders (32333936873).jpg",
+   "title": "Barry Jenkins with Andre Holland and Ashton Sanders (32333936873)",
+   "page": "https://commons.wikimedia.org/wiki/File:Barry_Jenkins_with_Andre_Holland_and_Ashton_Sanders_(32333936873).jpg"
+  },
+  {
+   "file": "Bong Joon-ho 2017.jpg",
+   "title": "Bong Joon-ho 2017",
+   "page": "https://commons.wikimedia.org/wiki/File:Bong_Joon-ho_2017.jpg"
+  },
+  {
+   "file": "Subir Banerjee in Pather Panchali (2).jpg",
+   "title": "Subir Banerjee in Pather Panchali (2)",
+   "page": "https://commons.wikimedia.org/wiki/File:Subir_Banerjee_in_Pather_Panchali_(2).jpg"
+  },
+  {
+   "file": "Sean Baker at the 2024 Toronto International Film Festival.jpg",
+   "title": "Sean Baker at the 2024 Toronto International Film Festival",
+   "page": "https://commons.wikimedia.org/wiki/File:Sean_Baker_at_the_2024_Toronto_International_Film_Festival.jpg"
+  },
+  {
+   "file": "Francis Ford Coppola (33906700778) (cropped).jpg",
+   "title": "Francis Ford Coppola (33906700778) (cropped)",
+   "page": "https://commons.wikimedia.org/wiki/File:Francis_Ford_Coppola_(33906700778)_(cropped).jpg"
+  },
+  {
+   "file": "Setsuko Hara and Yasujiro Ozu in Tokyo Story.jpg",
+   "title": "Setsuko Hara and Yasujiro Ozu in Tokyo Story",
+   "page": "https://commons.wikimedia.org/wiki/File:Setsuko_Hara_and_Yasujiro_Ozu_in_Tokyo_Story.jpg"
+  }
+ ]
+}

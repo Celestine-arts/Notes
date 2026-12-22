@@ -1,0 +1,13 @@
+/* mood: Sky | fx: clouds+birds | vibe: open blue day */
+:root[data-mood="sky"] {
+  color-scheme: light;
+  --bg: #e6f2ff; --surface: #ffffffb8; --ink: #12304f;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #1f66c4; --accent-2: #62b0ff;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #ffffff; --fx2: #bcdcff; --fx3: #8dc2ff;
+  --blob1: #bcdcff; --blob2: #62b0ff; --blob3: #ffffff; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #e6f2ff 0%, color-mix(in srgb, #e6f2ff 72%, #ffffff) 100%);
+}

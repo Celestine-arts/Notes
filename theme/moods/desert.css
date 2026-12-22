@@ -1,0 +1,13 @@
+/* mood: Desert | fx: motes+glints | vibe: warm sand, wind */
+:root[data-mood="desert"] {
+  color-scheme: light;
+  --bg: #fbf0dc; --surface: #ffffffb8; --ink: #3a2814;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #a84f14; --accent-2: #e9a23b;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #f0c987; --fx2: #e0a455; --fx3: #f7e3bd;
+  --blob1: #e0a455; --blob2: #e9a23b; --blob3: #f0c987; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #fbf0dc 0%, color-mix(in srgb, #fbf0dc 72%, #f0c987) 100%);
+}

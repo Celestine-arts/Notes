@@ -1,0 +1,13 @@
+/* mood: Lemon sorbet | fx: bubbles+motes | vibe: bright, fizzy, citrus */
+:root[data-mood="lemon"] {
+  color-scheme: light;
+  --bg: #fffbe6; --surface: #ffffffb8; --ink: #38351a;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #8f6200; --accent-2: #f2c94c;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #ffe27a; --fx2: #ffd23f; --fx3: #fff3b0;
+  --blob1: #ffd23f; --blob2: #f2c94c; --blob3: #ffe27a; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #fffbe6 0%, color-mix(in srgb, #fffbe6 72%, #ffe27a) 100%);
+}

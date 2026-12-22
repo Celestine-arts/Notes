@@ -1,0 +1,85 @@
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; padding: 0; min-height: 100%; overflow-x: hidden; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.68 var(--body-font);
+  transition: background-color .65s ease, color .55s ease;
+}
+
+/* Full-screen living scenery layers */
+#scene-bg {
+  position: fixed; inset: 0; z-index: -3;
+  background-color: var(--bg);
+  background-image: var(--bg-grad, none);
+  transition: background-color .7s ease;
+}
+#fx { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -2; pointer-events: none; }
+#beam {
+  position: fixed; top: -20vh; left: 50%; width: 140vw; height: 90vh; margin-left: -70vw; z-index: -1; pointer-events: none;
+  background: conic-gradient(from 195deg at 50% 0%, transparent 0deg, color-mix(in srgb, var(--accent) 18%, transparent) 9deg, transparent 20deg);
+  filter: blur(28px); opacity: .55; animation: beam 16s ease-in-out infinite alternate; transform-origin: 50% 0;
+}
+@keyframes beam { from { transform: rotate(-6deg); opacity: .35; } to { transform: rotate(7deg); opacity: .68; } }
+#grain {
+  position: fixed; inset: -50%; width: 200%; height: 200%; z-index: 5; pointer-events: none; opacity: .05;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+#prog {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0; z-index: 30;
+  background: linear-gradient(90deg, var(--accent-2), var(--accent));
+  box-shadow: 0 0 12px var(--accent);
+}
+
+#top {
+  position: sticky; top: 0; z-index: 20;
+  max-width: calc(var(--measure) + 4rem);
+  margin: 0 auto;
+  padding: .85rem 1.2rem;
+  display: flex; align-items: center; justify-content: space-between;
+  backdrop-filter: blur(18px) saturate(1.3);
+  -webkit-backdrop-filter: blur(18px) saturate(1.3);
+  background: color-mix(in srgb, var(--bg) 52%, transparent);
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0 0 18px 18px;
+}
+.brand { font: 700 1.25rem var(--display-font); color: var(--ink); text-decoration: none; letter-spacing: .04em; }
+.mood-pill {
+  font: 600 .72rem var(--ui-font);
+  letter-spacing: .09em; text-transform: uppercase;
+  padding: .3rem .75rem; border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  border: 1px solid var(--rule);
+  color: var(--accent);
+}
+
+#app {
+  max-width: calc(var(--measure) + 2.6rem);
+  margin: 1.4rem auto 4rem;
+  padding: 1.6rem 1.4rem 2.2rem;
+  border-radius: 22px;
+  background: color-mix(in srgb, var(--surface) 64%, transparent);
+  backdrop-filter: blur(18px) saturate(1.25);
+  -webkit-backdrop-filter: blur(18px) saturate(1.25);
+  border: 1px solid var(--rule);
+  box-shadow: 0 18px 55px color-mix(in srgb, var(--shadow-c) 28%, transparent), var(--glow);
+}
+#app.in { animation: rise .55s cubic-bezier(.2, .75, .2, 1); }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 640px) {
+  #app { margin: .8rem .65rem 3rem; padding: 1.15rem 1rem 1.6rem; border-radius: 18px; }
+  #top { border-radius: 0; }
+}
+
+/* Drifting colour fields: three large blurred blobs that slowly travel behind the page */
+#blobs { position: fixed; inset: 0; z-index: -3; overflow: hidden; pointer-events: none; }
+#blobs i { position: absolute; width: 58vmax; height: 58vmax; border-radius: 50%; filter: blur(72px); opacity: var(--blob-o);
+  animation: drift 26s ease-in-out infinite alternate; transition: background-color 1s ease, opacity 1s ease; will-change: transform; }
+#blobs i:nth-child(1) { background: var(--blob1); top: -22vmax; left: -16vmax; }
+#blobs i:nth-child(2) { background: var(--blob2); bottom: -26vmax; right: -16vmax; animation-duration: 33s; animation-delay: -9s; }
+#blobs i:nth-child(3) { background: var(--blob3); top: 28%; left: 34%; width: 42vmax; height: 42vmax; animation-duration: 41s; animation-delay: -17s; }
+@keyframes drift { 0% { transform: translate(0,0) scale(1); } 33% { transform: translate(14vmax,8vmax) scale(1.16); } 66% { transform: translate(-7vmax,15vmax) scale(.9); } 100% { transform: translate(9vmax,-7vmax) scale(1.1); } }
+
+/* Optional internet/local photo backdrop via --bg-img in any mood CSS */
+#scene-bg { background-image: var(--bg-img, none), var(--bg-grad, none); background-size: cover; background-position: center; background-repeat: no-repeat; }

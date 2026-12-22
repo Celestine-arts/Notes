@@ -1,0 +1,13 @@
+/* mood: Mountain | fx: snow+clouds | vibe: alpine air, light snow */
+:root[data-mood="mountain"] {
+  color-scheme: light;
+  --bg: #eef1f7; --surface: #ffffffb8; --ink: #232b3d;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #44589e; --accent-2: #9aa8d6;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #ffffff; --fx2: #c8d0e6; --fx3: #aab6dd;
+  --blob1: #c8d0e6; --blob2: #9aa8d6; --blob3: #ffffff; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #eef1f7 0%, color-mix(in srgb, #eef1f7 72%, #ffffff) 100%);
+}

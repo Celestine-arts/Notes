@@ -1,0 +1,13 @@
+/* mood: Lavender haze | fx: clouds+glints | vibe: dreamy, hazy, calm */
+:root[data-mood="lavender"] {
+  color-scheme: light;
+  --bg: #f5f0ff; --surface: #ffffffb8; --ink: #2c2347;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #6a42d0; --accent-2: #b79cf2;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #cdb8ff; --fx2: #a98af0; --fx3: #e6dcff;
+  --blob1: #a98af0; --blob2: #b79cf2; --blob3: #cdb8ff; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #f5f0ff 0%, color-mix(in srgb, #f5f0ff 72%, #cdb8ff) 100%);
+}

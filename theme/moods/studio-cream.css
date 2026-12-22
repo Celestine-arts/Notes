@@ -1,0 +1,20 @@
+/* mood: Studio Cream | fx: none | vibe: warm ivory archival page, crisp charcoal ink */
+:root[data-mood="studio-cream"] {
+  color-scheme: light;
+  --bg: #f6f2ea; --surface: #fcfaf5cc; --ink: #25221e;
+  --muted: #655e54;
+  --accent: #4c4338; --accent-2: #8f8270;
+  --rule: rgba(37, 34, 30, 0.13);
+  --glow: 0 0 36px rgba(76, 67, 56, 0.10);
+  --fx1: #e4ddd0; --fx2: #d4cab8; --fx3: #faf7f2;
+  --blob1: #e8e0d2; --blob2: #ded4c2; --blob3: #ece6db; --blob-o: 0.34;
+  --shadow-c: rgba(37, 34, 30, 0.22);
+  --bg-grad: linear-gradient(170deg, #f8f5ee 0%, #efe9dc 100%);
+}
+
+:root[data-mood="studio-cream"] #scene-bg {
+  background-image: url('../../assets/backgrounds/bg-studio-cream.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.72;
+}

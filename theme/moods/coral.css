@@ -1,0 +1,13 @@
+/* mood: Coral reef | fx: bubbles+waves | vibe: warm shallows, rising bubbles */
+:root[data-mood="coral"] {
+  color-scheme: light;
+  --bg: #fff0ee; --surface: #ffffffb8; --ink: #3d1f26;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #d1364f; --accent-2: #ff8a7a;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #ffb3a7; --fx2: #ff7f86; --fx3: #ffd7cf;
+  --blob1: #ff7f86; --blob2: #ff8a7a; --blob3: #ffb3a7; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #fff0ee 0%, color-mix(in srgb, #fff0ee 72%, #ffb3a7) 100%);
+}

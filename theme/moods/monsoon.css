@@ -1,0 +1,13 @@
+/* mood: Monsoon | fx: rain+fog+ripples | vibe: grey-green rain, wet air */
+:root[data-mood="monsoon"] {
+  color-scheme: light;
+  --bg: #e6efec; --surface: #ffffffb8; --ink: #17302c;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #1c6e62; --accent-2: #4f8499;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #8fb7b0; --fx2: #5a8fa0; --fx3: #b7d1cd;
+  --blob1: #5a8fa0; --blob2: #4f8499; --blob3: #8fb7b0; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #e6efec 0%, color-mix(in srgb, #e6efec 72%, #8fb7b0) 100%);
+}

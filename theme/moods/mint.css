@@ -1,0 +1,13 @@
+/* mood: Mint morning | fx: bubbles+glints | vibe: cool, clean, fresh air */
+:root[data-mood="mint"] {
+  color-scheme: light;
+  --bg: #eefaf4; --surface: #ffffffb8; --ink: #1c3a30;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #0f7a5a; --accent-2: #5fd0a8;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #a8ecd0; --fx2: #6fd8b0; --fx3: #d6f7e8;
+  --blob1: #6fd8b0; --blob2: #5fd0a8; --blob3: #a8ecd0; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #eefaf4 0%, color-mix(in srgb, #eefaf4 72%, #a8ecd0) 100%);
+}

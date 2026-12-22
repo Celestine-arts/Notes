@@ -1,0 +1,20 @@
+/* mood: Sea | fx: waves+bubbles+birds | vibe: bright shallows, gulls */
+:root[data-mood="sea"] {
+  color-scheme: light;
+  --bg: #e9f7fa; --surface: #ffffffb8; --ink: #0f3340;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #0a7289; --accent-2: #3cc7c0;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #8fe0e6; --fx2: #4fc3d9; --fx3: #d2f4f7;
+  --blob1: #4fc3d9; --blob2: #3cc7c0; --blob3: #8fe0e6; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #e9f7fa 0%, color-mix(in srgb, #e9f7fa 72%, #8fe0e6) 100%);
+}
+
+:root[data-mood="sea"] #scene-bg {
+  background-image: url('../../assets/backgrounds/bg-sea.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.56;
+}

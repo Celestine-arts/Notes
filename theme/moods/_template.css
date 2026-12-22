@@ -1,0 +1,6 @@
+/* mood: NAME | fx: none | vibe: a few words */
+:root[data-mood="ID"] {
+  --bg: #0c0f1d; --surface: #151a2e; --ink: #e9e6f2; --muted: #9a9bb8;
+  --accent: #a9b8ff; --accent-2: #d8b7ff; --rule: rgba(255,255,255,.12);
+  --glow: 0 0 48px rgba(169,184,255,.22);
+}

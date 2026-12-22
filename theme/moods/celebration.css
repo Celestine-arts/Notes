@@ -1,0 +1,13 @@
+/* mood: Celebration | fx: confetti+glints | vibe: party colours, pure fun */
+:root[data-mood="celebration"] {
+  color-scheme: light;
+  --bg: #fff7fb; --surface: #ffffffb8; --ink: #2d1f3d;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #8a3fd1; --accent-2: #ff5d8f;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #ff5d8f; --fx2: #3fb6ff; --fx3: #ffc933;
+  --blob1: #3fb6ff; --blob2: #ff5d8f; --blob3: #ff5d8f; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #fff7fb 0%, color-mix(in srgb, #fff7fb 72%, #ff5d8f) 100%);
+}

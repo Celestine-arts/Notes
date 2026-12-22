@@ -1,0 +1,13 @@
+/* mood: Hill country | fx: ridges+fog+birds | vibe: misty ridges, tea-green hills */
+:root[data-mood="hill-country"] {
+  color-scheme: light;
+  --bg: #edf5ea; --surface: #ffffffb8; --ink: #1d3322;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #2f7d3b; --accent-2: #86b96a;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #a8cfa0; --fx2: #7fb286; --fx3: #d6e9d0;
+  --blob1: #7fb286; --blob2: #86b96a; --blob3: #a8cfa0; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #edf5ea 0%, color-mix(in srgb, #edf5ea 72%, #a8cfa0) 100%);
+}

@@ -1,0 +1,20 @@
+/* mood: Paper and ink | fx: motes+glints | vibe: sunlit desk, floating dust */
+:root[data-mood="paper"] {
+  color-scheme: light;
+  --bg: #faf6ee; --surface: #ffffffb8; --ink: #2a2620;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #8a4b2a; --accent-2: #c9a66b;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #d9cdb4; --fx2: #c9a66b; --fx3: #efe6d2;
+  --blob1: #c9a66b; --blob2: #c9a66b; --blob3: #d9cdb4; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #faf6ee 0%, color-mix(in srgb, #faf6ee 72%, #d9cdb4) 100%);
+}
+
+:root[data-mood="paper"] #scene-bg {
+  background-image: url('../../assets/backgrounds/bg-paper.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.62;
+}

@@ -1,0 +1,13 @@
+/* mood: Green fields | fx: leaves+birds | vibe: open meadow, spring */
+:root[data-mood="green-fields"] {
+  color-scheme: light;
+  --bg: #f0f8e6; --surface: #ffffffb8; --ink: #1f3318;
+  --muted: color-mix(in srgb, var(--ink) 62%, var(--bg));
+  --accent: #36791a; --accent-2: #94c94a;
+  --rule: color-mix(in srgb, var(--ink) 14%, transparent);
+  --glow: 0 0 44px color-mix(in srgb, var(--accent) 22%, transparent);
+  --fx1: #b6dc7a; --fx2: #7fbf4a; --fx3: #dff0c0;
+  --blob1: #7fbf4a; --blob2: #94c94a; --blob3: #b6dc7a; --blob-o: 0.42;
+  --shadow-c: color-mix(in srgb, var(--accent) 30%, var(--ink));
+  --bg-grad: linear-gradient(165deg, #f0f8e6 0%, color-mix(in srgb, #f0f8e6 72%, #b6dc7a) 100%);
+}
