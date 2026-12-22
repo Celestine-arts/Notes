@@ -1,0 +1,15 @@
+Pan and tilt :: A pan turns the camera left or right and a tilt turns it up or down, without moving the camera through space.
+Dolly (tracking shot) :: A shot in which the whole camera moves through space on wheels or rails.
+Handheld :: A camera carried by the operator, giving a living and slightly unsteady feel.
+Motivated movement :: Camera movement that has a story reason, such as following a person or revealing something.
+Cut on action :: Cutting during a movement so that the eye follows the action and does not notice the change of frame.
+Shot and reverse shot :: A conversation cut as an alternation between one speaker and the other.
+Ellipsis :: A gap in time that the cut leaves out, which the audience fills in.
+Match cut :: A cut that links two shots by a similar shape, movement or idea.
+Frame rate :: The number of pictures shown per second. Shooting at a higher rate and playing at the normal rate gives slow motion.
+Key, fill and back light :: The main light, the softer light that lifts the shadows, and the light from behind that separates a person from the background.
+Catchlight :: A small highlight in the eye that makes it look alive.
+Room tone :: A short recording of a location's silence, used by the editor to fill gaps in the sound.
+Wild line :: A line recorded again on its own, without the camera, to replace a line spoiled by noise.
+ADR :: Automated dialogue replacement: re-recording lines in a studio to match the picture.
+Set-up, build, pay-off :: The three parts of a gag: establish a fact, raise it, and deliver it in a surprising way.

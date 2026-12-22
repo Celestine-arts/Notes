@@ -1,0 +1,55 @@
+? Why do cinema cameras typically use a 180-degree shutter rule at 24fps?
+- To freeze fast water droplets sharply with zero blur
++ To create natural motion blur that feels smooth and cinematic
+- To double the file size automatically
+- To make colors brighter indoors
+> At 24fps, a ~1/48s shutter gives natural cinematic motion blur.
+
+? What does 'negative fill' do in a lighting setup?
+- Adds a second bright spotlight behind the actor
++ Uses dark material to absorb bounced light and deepen shadow contrast
+- Removes green screen edges in editing
+- Replaces the need for a microphone
+> Subtracting bounce light adds instant depth and mood to your face.
+
+? What is 'diegetic sound'?
+- Dramatic orchestra music only the audience hears
++ Sound originating inside the story world that characters can hear
+- Audio exported only on Blu-ray menus
+- A voiceover added after wrapping
+> Footsteps, rain, and radio music in a room are diegetic.
+
+? Why do studios often need ~2.5x the production budget worldwide to break even?
+- Cameras cost triple after release
++ Cinemas keep roughly half the ticket split and marketing (P&A) adds major cost
+- Actors take 90% of opening weekend tickets
+- Trailers are taxed at 80%
+> Exhibitor splits plus marketing costs must be recouped before profit.
+
+? What key lesson can independent filmmakers learn from K-pop fan ecosystems?
+- Hide behind expensive billboards and ignore viewers
++ Build cohesive visual eras, lore, and direct high-trust community loops
+- Post only once every five years with zero behind-the-scenes context
+- Rely strictly on paid bots to inflate charts
+> Consistent eras and genuine community create durable evangelists.
+
+? How do A24's marketing strategy and Christopher Nolan's differ?
+- Neither makes films for theaters
++ A24 leans on curated bold indie taste; Nolan anchors event-scale practical theatrical trust
+- Both only shoot vertical phone videos
+- Both avoid film festivals completely
+> Understanding both models helps you position indie and commercial work.
+
+? Why should filmmakers record 30 to 60 seconds of 'room tone' on every set?
+- To test speaker bass levels in cinemas
++ So editors can bridge dialogue cuts cleanly without jarring silence drops
+- To replace actor performances completely
+- To cool down lighting fixtures
+> Clean room tone makes invisible professional audio edits possible.
+
+? Which metrics should an actor track weekly?
+- Only unpredictable follower spikes
++ Controllable leading inputs like camera reps, pages studied, and tapes completed
+- Comparing bank balances with movie stars
+- Refreshing audition portals hourly
+> Controllable habits drive long-term skill and bookings.

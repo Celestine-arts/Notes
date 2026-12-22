@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270">
+<rect width="720" height="270" rx="18" fill="#0b1220"/>
+<text x="36" y="38" font-family="system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#34d399">LENS CHOICE · HOW FOCAL LENGTH SHAPES EMOTION</text>
+<g transform="translate(36,62)">
+  <rect width="198" height="170" rx="14" fill="#132033" stroke="#38bdf8" stroke-width="1.5"/>
+  <polygon points="24,85 170,28 170,142" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle cx="24" cy="85" r="7" fill="#38bdf8"/>
+  <text x="99" y="158" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">24mm WIDE · Big world</text>
+</g>
+<g transform="translate(261,62)">
+  <rect width="198" height="170" rx="14" fill="#132033" stroke="#34d399" stroke-width="1.5"/>
+  <polygon points="24,85 170,50 170,120" fill="rgba(52,211,153,0.18)" stroke="#34d399" stroke-width="1.5"/>
+  <circle cx="24" cy="85" r="7" fill="#34d399"/>
+  <text x="99" y="158" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#6ee7b7">50mm NATURAL · Human eye</text>
+</g>
+<g transform="translate(486,62)">
+  <rect width="198" height="170" rx="14" fill="#132033" stroke="#c084fc" stroke-width="1.5"/>
+  <polygon points="24,85 170,66 170,104" fill="rgba(192,132,252,0.22)" stroke="#c084fc" stroke-width="1.5"/>
+  <circle cx="24" cy="85" r="7" fill="#c084fc"/>
+  <text x="99" y="158" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#e9d5ff">85mm PORTRAIT · Intimate</text>
+</g>
+</svg>

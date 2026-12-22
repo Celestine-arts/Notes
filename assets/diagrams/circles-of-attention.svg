@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340">
+<rect width="720" height="340" rx="18" fill="#0b1220"/>
+<text x="36" y="42" font-family="system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#67e8f9">STANISLAVSKI · CIRCLES OF ATTENTION</text>
+<circle cx="360" cy="190" r="128" fill="rgba(56,189,248,0.10)" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="360" cy="190" r="82" fill="rgba(52,211,153,0.14)" stroke="#34d399" stroke-width="2"/>
+<circle cx="360" cy="190" r="36" fill="rgba(251,191,36,0.28)" stroke="#fbbf24" stroke-width="2.5"/>
+<circle cx="360" cy="190" r="7" fill="#fef3c7"/>
+<text x="360" y="213" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fef3c7">YOU</text>
+<text x="360" y="138" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#fde68a">SMALL (Solitude / Prop)</text>
+<text x="360" y="96" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#a7f3d0">MEDIUM (Partner / Table)</text>
+<text x="360" y="60" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">LARGE (Whole Room / Crowd)</text>
+<text x="360" y="328" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">When anxiety spikes on camera, drop straight back to the SMALL circle.</text>
+</svg>

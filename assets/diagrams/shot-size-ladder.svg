@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280">
+<rect width="720" height="280" rx="18" fill="#0b1220"/>
+<text x="32" y="38" font-family="system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#38bdf8">SHOT-SIZE LADDER · FROM WORLD TO THOUGHT</text>
+<g transform="translate(32,68)">
+  <rect width="120" height="145" rx="12" fill="#132033" stroke="#334155"/>
+  <circle cx="60" cy="48" r="10" fill="#94a3b8"/><rect x="46" y="60" width="28" height="44" rx="8" fill="#64748b"/>
+  <rect x="48" y="104" width="10" height="28" rx="4" fill="#475569"/><rect x="62" y="104" width="10" height="28" rx="4" fill="#475569"/>
+  <text x="60" y="168" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">WIDE (WS)</text>
+  <text x="60" y="185" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Full body + place</text>
+</g>
+<g transform="translate(166,68)">
+  <rect width="120" height="145" rx="12" fill="#132033" stroke="#334155"/>
+  <circle cx="60" cy="46" r="16" fill="#cbd5e1"/><rect x="38" y="65" width="44" height="62" rx="12" fill="#64748b"/>
+  <line x1="8" y1="127" x2="112" y2="127" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="60" y="168" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">MEDIUM (MS)</text>
+  <text x="60" y="185" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Waist up + hands</text>
+</g>
+<g transform="translate(300,68)">
+  <rect width="120" height="145" rx="12" fill="#132033" stroke="#38bdf8" stroke-width="1.8"/>
+  <circle cx="60" cy="54" r="24" fill="#e2e8f0"/><rect x="28" y="82" width="64" height="50" rx="18" fill="#64748b"/>
+  <text x="60" y="168" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">MCU</text>
+  <text x="60" y="185" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Self-tape standard</text>
+</g>
+<g transform="translate(434,68)">
+  <rect width="120" height="145" rx="12" fill="#132033" stroke="#a78bfa" stroke-width="1.8"/>
+  <circle cx="60" cy="70" r="38" fill="#f1f5f9"/>
+  <circle cx="46" cy="64" r="4" fill="#0f172a"/><circle cx="74" cy="64" r="4" fill="#0f172a"/>
+  <text x="60" y="168" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#c4b5fd">CLOSE-UP (CU)</text>
+  <text x="60" y="185" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Micro-expressions</text>
+</g>
+<g transform="translate(568,68)">
+  <rect width="120" height="145" rx="12" fill="#132033" stroke="#fbbf24" stroke-width="1.8"/>
+  <ellipse cx="60" cy="72" rx="44" ry="22" fill="#f8fafc"/>
+  <circle cx="60" cy="72" r="14" fill="#0ea5e9"/><circle cx="60" cy="72" r="6" fill="#020617"/>
+  <text x="60" y="168" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#fde68a">EXTREME CU</text>
+  <text x="60" y="185" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Eyes &amp; subtext</text>
+</g>
+</svg>

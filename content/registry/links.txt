@@ -1,0 +1,138 @@
+# id | kind | title | url
+# kinds: READ WATCH SB SHORT SONG HUB DRILL (film names have no links)
+l1-rodenburg-second-circle | ARCHIVE_UPLOAD | Patsy Rodenburg: The Second Circle (NYC talk) | https://www.youtube.com/watch?v=zqOVhH2lkow
+l1-rodenburg-interview | INTERVIEW | Ana Reed and Patsy Rodenburg: Three Circles of Energy | https://www.youtube.com/watch?v=KjgnJVuyPwo
+l1-hagen-class | DOCUMENTARY | Uta Hagen's Acting Class (HB Studio documentary) | https://www.youtube.com/watch?v=RLSkEL3T6JI
+l1-hagen-substitution | EXPLAINER | Uta Hagen technique: substitution and object exercises | https://www.youtube.com/watch?v=nD6QZnXg8jM
+l1-hagen-endowment | DEMO | Uta Hagen exercise: endowment | https://www.youtube.com/watch?v=nPpw8fQ6Bq4
+l1-adler-imagination | EXPLAINER | Stella Adler technique: imagination and script-based work | https://www.youtube.com/watch?v=e9rMW2qsY3Q
+l1-adler-educated | EXPLAINER | The Educated Imagination (Adler) | https://www.youtube.com/watch?v=gxWKfTIiDbk
+l1-adler-masters | DOCUMENTARY | Stella Adler: The Art of Acting (American Masters) | https://www.youtube.com/watch?v=VE5lvw9FpH4
+l3-caine-bbc | RE_UPLOAD | Michael Caine: Acting in Film (1987 BBC masterclass) | https://www.youtube.com/watch?v=kd9UeX1H6Fc
+l3-caine-alt | RE_UPLOAD | Michael Caine: Acting in Film (second upload) | https://www.youtube.com/watch?v=5wLhCAC0vKI
+l8-sb-bttf-blocking | STUDIOBINDER | StudioBinder: How Back to the Future uses perfect blocking | https://www.youtube.com/watch?v=EqTn6lfRNow
+l1-chekhov-pg-intro | CLASS | Chekhov: Psychological Gesture, the crown jewel (10-minute class) | https://www.youtube.com/watch?v=e0CTc_lqB2s
+l1-chekhov-pg-steps | CLASS | Chekhov: how to use Psychological Gesture step by step | https://www.youtube.com/watch?v=rrEiPAvaPGE
+l1-black-hole | SHORT_FILM | The Black Hole (Phil & Olly) via the DUST channel | https://www.youtube.com/watch?v=ijEfmJLV5PE
+l1-sia-chandelier | OFFICIAL | Sia: Chandelier (official video) | https://www.youtube.com/watch?v=2vjPBrBU-TM
+l1-hagen-class-1 | VERIFIED_TITLE_AND_PAGE_CONFIRMED_IN_SEARCH | Uta Hagen's Acting Class, Part 1 | https://www.youtube.com/watch?v=SseJhOPV9nY
+l1-hagen-class-2 | VERIFIED_LISTED_AS_PART_2_NEXT_TO_PART_1_BY_AN_INDEPENDENT_PAGE | Uta Hagen's Acting Class, Part 2 | https://www.youtube.com/watch?v=zfeAcUyZk0I
+l1-alexander | VERIFIED_VIDEO_EXISTS_GENERAL_NOT_ACTOR_SPECIFIC | Alexander Technique guided exercise (qualified teacher Pete Robinson) | https://www.youtube.com/watch?v=IzEKcohwCSI
+l1-pmr | VERIFIED_LINKED_AS_PMR_BY_A_UNIVERSITY_WELLNESS_PAGE | Progressive muscle relaxation (guided) | https://www.youtube.com/watch?v=2IJUD-e14FY
+l1-praise-you | VERIFIED_OFFICIAL_3_47 | Fatboy Slim: Praise You (official video, Skint Records) | https://www.youtube.com/watch?v=ruAi4VBoBSM
+l1-black-hole-alt | VERIFIED_TITLE_CONFIRMED_IN_SEARCH_ALTERNATE | The Black Hole (Phil & Olly), NineJunctions upload | https://www.youtube.com/watch?v=RSmjqss0XKQ
+l1-sb-directing-without-words | STUDIOBINDER | StudioBinder: Directing Without Words | https://www.youtube.com/watch?v=WMcWLFtGnAs
+l1-alexander-actor | VERIFIED_TITLE_AND_TEACHER_SHOWN_IN_SEARCH | An acting lesson with the Alexander Technique (Sarah Barker) | https://www.youtube.com/watch?v=VaoBsca9sq4
+l2-meisner-repetition-houde | EXPLAINER | Meisner Technique Part 1: What is Repetition (Houde School of Acting) | https://www.youtube.com/watch?v=Pqbj56AFVZo
+l2-meisner-repetition-evolving | DEMO | The Repetition Evolving (The Meisner Technique Studio) | https://www.youtube.com/watch?v=Et4re4whBR0
+l2-meisner-purpose | TEACHING | The reason for the Meisner repetition exercise (Jim Jarrett) | https://www.youtube.com/watch?v=n3WqR9BhKGA
+l5-selftape-sagaftra | OFFICIAL | SAG-AFTRA Foundation: Casting Directors, how to create a self tape | https://www.youtube.com/watch?v=Hpp1TfGXo_U
+l7-efap-coen | OFFICIAL | Every Frame a Painting: Joel & Ethan Coen, Shot - Reverse Shot | https://www.youtube.com/watch?v=5UE3jz_O_EM
+l3-sb-shotsizes | STUDIOBINDER | StudioBinder, The Shot List Ep. 1: every camera shot size explained | https://www.youtube.com/watch?v=AyML8xuKfoc
+l3-sb-framing | STUDIOBINDER | StudioBinder, The Shot List: camera framing (singles, two-shots, OTS) | https://www.youtube.com/watch?v=qQNiqzuXjoM
+l3-sb-angles | STUDIOBINDER | StudioBinder, The Shot List Ep. 3: ultimate guide to camera angles | https://www.youtube.com/watch?v=wLfZL9PZI9k
+l7-sb-movement | STUDIOBINDER | StudioBinder, The Shot List Ep. 6: ultimate guide to camera movement | https://www.youtube.com/watch?v=IiyBo-qLDeM
+l8-sb-direct-actors | STUDIOBINDER | StudioBinder: How to Direct Actors, advice from the greats | https://www.youtube.com/watch?v=kDzUx6t09tg
+l8-sb-direct-actors-2 | STUDIOBINDER | StudioBinder: Directing Actors Pt. 2, 24 filmmakers | https://www.youtube.com/watch?v=SJyTb90neKs
+l8-sb-where-to-look | STUDIOBINDER_ACADEMY | StudioBinder Academy: How a director tells you where to look | https://www.youtube.com/watch?v=npHWo0Dgb28
+l6-sb-subtext | STUDIOBINDER | StudioBinder: Writing Subtext, the secret to what is under the surface | https://www.youtube.com/watch?v=wrR8ggeD4h4
+l6-sb-three-act | STUDIOBINDER | StudioBinder: Three Act Structure explained (Jurassic Park, K.M. Weiland) | https://www.youtube.com/watch?v=tvqjp1CxxD8
+l2-hurt | OFFICIAL | Johnny Cash: Hurt (official video, dir. Mark Romanek) | https://www.youtube.com/watch?v=8AHCfZTRGiI
+l1-weapon-of-choice | OFFICIAL | Fatboy Slim: Weapon of Choice (official 4K, Christopher Walken, dir. Spike Jonze) | https://www.youtube.com/watch?v=wCDIYvFmgW8
+l2-operator | SHORT_FILM | Operator (Caroline Bartleet, 2015) | https://www.youtube.com/watch?v=1Eb8hlEWvJU
+l2-phone-call | SHORT_FILM | The Phone Call (Oscar-winning short, Sally Hawkins and Jim Broadbent) | https://www.youtube.com/watch?v=tq1BYeCXzEs
+l3-silent-child | SHORT_FILM_OFFICIAL | The Silent Child, full film (official film channel playlist) | https://www.youtube.com/playlist?list=PLTHxndDxaW8F-tM7dGtzO1odq7_z4cW_K
+l3-silent-child-trailer | TRAILER | The Silent Child, official trailer | https://www.youtube.com/watch?v=IxwBd9OMOC4
+l2-curfew-trailer | TRAILER_ONLY | Curfew, official trailer (full film: no confirmed free official upload) | https://www.youtube.com/watch?v=XLAVg17luqc
+l2-stutterer | SHORT_FILM_PUBLISHER_UPLOAD | Stutterer (Oscar-winning short), posted by The New Yorker | https://www.youtube.com/watch?v=2m_VTZR5MU0
+l3-bafta-walters | BAFTA_GURU | BAFTA Guru masterclass: Ashley Walters on his career and craft | https://www.youtube.com/watch?v=T09kvPHP6XM
+l3-bafta-cumberbatch | BAFTA_GURU | BAFTA Guru: Benedict Cumberbatch on how he started acting | https://www.youtube.com/watch?v=UeLRa_UuLN4
+l4-improv-what | EXPLAINER | What is improv? Short form, long form, yes-and (improv for actors) | https://www.youtube.com/watch?v=cfgjrcNiEjs
+l4-improv-yes-and | CLASS | How to Yes, And in improv (with a warm-up game) | https://www.youtube.com/watch?v=oJAi0w8eHpQ
+l1-solo-exercises | EXERCISES | How to start acting: exercises to do alone | https://www.youtube.com/watch?v=GdQkyQrQawM
+l7-efap-kurosawa | OFFICIAL | Every Frame a Painting: Akira Kurosawa, Composing Movement | https://www.youtube.com/watch?v=doaQC-S8de8
+l7-efap-kon | OFFICIAL | Every Frame a Painting: Satoshi Kon, Editing Space & Time | https://www.youtube.com/watch?v=oz49vQwSoTE
+l6-sb-stc-interstellar | STUDIOBINDER | StudioBinder: Save the Cat beat sheet, Interstellar in 15 beats | https://www.youtube.com/watch?v=N_JxIzYfZGM
+l6-sb-infinity-war | STUDIOBINDER | StudioBinder: Story structure, Avengers Infinity War vs Save the Cat | https://www.youtube.com/watch?v=BDIayz-hyKk
+l6-sb-parasite | STUDIOBINDER | StudioBinder: Parasite explained in 15 beats (3-act structure) | https://www.youtube.com/watch?v=2kil95fwMVo
+l6-sb-story-circle | STUDIOBINDER_CHANNEL_NOT_SHOWN_IN_RESULT | StudioBinder: Dan Harmon Story Circle, 8 proven steps | https://www.youtube.com/watch?v=-XGUVkOmPTA
+l7-lighting-fulltime | CREATOR_VIDEO | Full Time Filmmaker: How to create stunning cinematic lighting (key, back, fill, portrait patterns) | https://www.youtube.com/watch?v=eZ5hpcn6tIM
+l6-lfts-black-panther | LFTS_ID_READ_FROM_THE_ARTICLE_S_VIDEO_THUMBNAIL | Lessons from the Screenplay: Black Panther, creating an empathetic villain | https://www.youtube.com/watch?v=rML_5rkQ2bM
+l6-lfts-first-ten-pages | LFTS_EMBED_READ_FROM_ARTICLE | Lessons from the Screenplay: The First Ten Pages (The Devil Wears Prada) | https://www.youtube.com/watch?v=-WgzNFEu61o
+l6-lfts-2plus2 | LFTS_LINK_GIVEN_IN_ARTICLE | Lessons from the Screenplay: The Unifying Theory of 2+2 (No Country for Old Men) | https://www.youtube.com/watch?v=KADoPXknQCI
+l6-lfts-perfect-antagonist | LFTS_EMBED_READ_FROM_ARTICLE | Lessons from the Screenplay: The Perfect Antagonist (The Joker) | https://www.youtube.com/watch?v=pFUKeD3FJm8
+l6-sb-antagonist-article | ARTICLE | StudioBinder article: 4 essential principles for creating the ultimate antagonist | https://www.studiobinder.com/blog/essential-principles-for-creating-the-ultimate-antagonist/
+l7-sb-science-of-sound | STUDIOBINDER | StudioBinder: The Science of Sound in Film, film sound recording for beginners | https://www.youtube.com/watch?v=mXtnHHJFREM
+l7-sb-recording-sound | STUDIOBINDER | StudioBinder: Recording Sound for Film, how to get pristine audio | https://www.youtube.com/watch?v=6fSlQ1tRMrE
+l7-sb-six-ways-edit | STUDIOBINDER | StudioBinder, The Shot List Ep. 10: 6 ways to edit any scene | https://www.youtube.com/watch?v=FVR8zz8ci2k
+l7-sb-transitions | STUDIOBINDER_CHANNEL_INFERRED_FROM_ITS_SERIES_LINKS | StudioBinder, The Shot List Ep. 9: ultimate guide to scene transitions | https://www.youtube.com/watch?v=TKXBAaQB03U
+l9-sb-shot-list | STUDIOBINDER | StudioBinder: What is a shot list and how to make one | https://www.youtube.com/watch?v=BdyhNmVFXdw
+l9-filmriot-cinematography | FILM_RIOT_OFFICIAL | Film Riot: Basic cinematography tips (day and night lighting setups) | https://www.youtube.com/watch?v=rSo_bMFT5YI
+l5-reel-casting-director | INTERVIEW | What to put on your acting showreel (casting director Sophie Kingston-Smith) | https://www.youtube.com/watch?v=7paGcA_nizg
+l5-reel-constant-casting | CASTING_TIPS | Constant Casting: 10 tips for making an actor's showreel from scratch | https://www.youtube.com/watch?v=kv93pc6Df90
+l5-reel-from-scratch | TUTORIAL | How to make an acting reel from scratch (shooting your own scenes) | https://www.youtube.com/watch?v=qMa0vCsJSvo
+l7-sb-frame-rate | STUDIOBINDER | StudioBinder, The Shot List Ep. 8: What is frame rate? | https://www.youtube.com/watch?v=7lUFluLOh-s
+l7-efap-editor | OFFICIAL | Every Frame a Painting: How Does an Editor Think and Feel? | https://www.youtube.com/watch?v=3Q3eITC01Fg
+l7-efap-wright | OFFICIAL | Every Frame a Painting: Edgar Wright, How to Do Visual Comedy | https://www.youtube.com/watch?v=3FOzD4Sfgag
+l7-efap-keaton | OFFICIAL | Every Frame a Painting: Buster Keaton, The Art of the Gag | https://www.youtube.com/watch?v=UWEjxkkB8Xs
+l9-sb-location-scouting | STUDIOBINDER | StudioBinder: Location scouting explained (with tech scout checklist) | https://www.youtube.com/watch?v=0dfsxW0BrXQ
+l4-accent-amy-walker | MASTERCLASS | Amy Walker: How to learn any accent (Part 1) | https://www.youtube.com/watch?v=VJyTA4VlZus
+l4-accent-will-van-moss | DIALECT_COACH | Dialect coach Will Van Moss: how to master or reduce any accent | https://www.youtube.com/watch?v=3cwZ2yRl_to
+l7-radiohead-no-surprises | LIKELY_OFFICIAL_CITED_BY_ANOTHER_UPLOADER_AS_THE_OFFICIAL_VIDEO_RE_CHECK | Radiohead: No Surprises (music video, dir. Grant Gee) | https://www.youtube.com/watch?v=u5CVsCnxyXg
+l9-d4darious-directing | D4DARIOUS_CHANNEL_NAME_CONFIRMED_IN_THE_VIDEO_DATA | D4Darious: How to become a film director, 5 qualities of a good director | https://www.youtube.com/watch?v=bZl4ybdxmrs
+l8-sb-ft-tone | STUDIOBINDER | StudioBinder, Filmmaking Techniques for Directors Ep. 1: Film Tone | https://www.youtube.com/watch?v=Tkbto1oLAnE
+l8-sb-ft-production-design | STUDIOBINDER | StudioBinder, Filmmaking Techniques for Directors Ep. 2: Production Design | https://www.youtube.com/watch?v=wNXNEs2eBkg
+l8-sb-ft-blocking | STUDIOBINDER | StudioBinder, Filmmaking Techniques for Directors Ep. 3: Film Blocking Tutorial | https://www.youtube.com/watch?v=9AGaECt9j4g
+l8-sb-ft-color | STUDIOBINDER | StudioBinder, Filmmaking Techniques for Directors Ep. 5: Color Theory in Film | https://www.youtube.com/watch?v=lINVnA3rVIE
+l8-sb-ft-camera-movement | STUDIOBINDER | StudioBinder, Filmmaking Techniques for Directors Ep. 4: Directing Camera Movement | https://www.youtube.com/watch?v=GbnYBmqBbKA
+l6-sb-great-scenes | STUDIOBINDER | StudioBinder: How to Write Great Scenes, 4 elements every scene should have | https://www.youtube.com/watch?v=3TukzX6R57Y
+l6-sb-page-to-picture | STUDIOBINDER_PLAYLIST | StudioBinder playlist: Page to Picture (22 screenwriting videos) | https://www.youtube.com/playlist?list=PLEzQZpmbzckXeB51uPexULfYV3mX7DCdv
+l6-sb-opening-1 | STUDIOBINDER | StudioBinder: Art of the Opening Scene, 6 ways from Nolan to Baumbach | https://www.youtube.com/watch?v=Jw_ysaoVlt4
+l6-sb-opening-2 | STUDIOBINDER | StudioBinder: Art of the Opening Scene Pt. 2, from Scorsese to Tarantino | https://www.youtube.com/watch?v=r2vtbcfmFDY
+l6-sb-opening-3 | STUDIOBINDER | StudioBinder: Art of the Opening Scene Pt. 3, from Fincher to Villeneuve | https://www.youtube.com/watch?v=LdEgQGdoFQA
+l6-sbacad-hook | STUDIOBINDER_ACADEMY | StudioBinder Academy: Why some movies hook you instantly (opening shots) | https://www.youtube.com/watch?v=822eeaOBVII
+l7-sbacad-silence | STUDIOBINDER_ACADEMY | StudioBinder Academy: Why silence is louder than sound in film | https://www.youtube.com/watch?v=an07U4DWXDo
+l6-sbacad-elements | STUDIOBINDER_ACADEMY | StudioBinder Academy: Screenwriting elements explained | https://www.youtube.com/watch?v=lj_uyLT44Zo
+l6-sb-positive-arc | LIKELY_STUDIOBINDER_TITLE_AND_FREE_WORKSHEET_STYLE_MATCH_CHANNEL_NOT_SHOWN | How to write a character arc: Positive Change arcs explained (K.M. Weiland) | https://www.youtube.com/watch?v=CS1QkWSnP_o
+l3-sbacad-180 | STUDIOBINDER_ACADEMY | StudioBinder Academy: The filmmaking rule you never notice (eyelines and the 180-degree rule) | https://www.youtube.com/watch?v=65vDqKTkUPk
+l3-sb-continuity-article | ARTICLE | StudioBinder article: What is continuity editing in film? | https://www.studiobinder.com/blog/what-is-continuity-editing-in-film/
+l3-sb-screen-direction-article | ARTICLE | StudioBinder article: What is screen direction in film? | https://www.studiobinder.com/blog/what-is-screen-direction-in-film/
+l8-sb-mise-en-scene | STUDIOBINDER_STYLE_BIT_LY_GUIDE_LINK_CHANNEL_NOT_SHOWN | What is mise en scene: how directors like Kubrick master the elements of visual storytelling | https://www.youtube.com/watch?v=3euNFd7-TCg
+l8-sb-kubrick-colors | STUDIOBINDER_STYLE_MISE_EN_SCENE_SERIES_CHANNEL_NOT_SHOWN | The colors of Stanley Kubrick: color theory from The Shining to 2001 | https://www.youtube.com/watch?v=yVdhm9P8I6o
+l8-sb-spielberg-oner | STUDIOBINDER_STYLE_BIT_LY_BLOCKING_LINK_CHANNEL_NOT_SHOWN | Jurassic Park and the Spielberg Oner: how to direct a long take | https://www.youtube.com/watch?v=xeKIsQV8x40
+l8-sb-stage-scenes | STUDIOBINDER_TITLE_CHANNEL_NOT_SHOWN | How Kubrick, Spielberg and Inarritu stage their scenes | https://www.youtube.com/watch?v=o-4rk3T8PbQ
+l4-script-4steps | ACTING_COACH | 4 steps to analyze any script for an audition (with examples) | https://www.youtube.com/watch?v=MjYBdnl2UUQ
+l4-script-scoring | ACTING_CLASS | Playing to Win: scoring your script into beats (10 Minute Acting Class) | https://www.youtube.com/watch?v=4CZm2BBl2OU
+l4-script-smart | DRAMA_SCHOOL | How to break down a script with the S.M.A.R.T. technique (Vancouver Academy of Dramatic Arts) | https://www.youtube.com/watch?v=vXCRohthlTU
+l4-this-is-america | OFFICIAL | Childish Gambino: This Is America (official video, dir. Hiro Murai). Contains graphic violence | https://www.youtube.com/watch?v=VYOjWnS4cMY
+l7-karma-police | OFFICIAL_DESCRIPTION_NAMES_XL_RECORDINGS_AND_THE_DIRECTOR | Radiohead: Karma Police (official video, dir. Jonathan Glazer) | https://www.youtube.com/watch?v=1uYWYWPc9HU
+l8-humble | OFFICIAL_TWO_SEPARATE_UPLOADS_POINT_TO_IT_AS_THE_OFFICIAL_VIDEO_MXAQPJMX7JE_IS_A_BACKUP_UPLOAD | Kendrick Lamar: HUMBLE. (official music video, dir. Dave Meyers and The Little Homies) | https://www.youtube.com/watch?v=tvTRZJ-4EyI
+l1-nt-voice-warmup | VERIFIED_NATIONAL_THEATRE_ABOUT_11_MINUTES | An Actor's Warm-Up (voice), with Jeannette Nelson, National Theatre | https://www.youtube.com/watch?v=CFXqyl4C1J4
+l1-actor-physical-warmup | VERIFIED_CITED_AS_THE_NATIONAL_THEATRE_VIDEO_ABOUT_5_5_MINUTES | An Actor's Warm-Up, part one (physical, National Theatre) | https://www.youtube.com/watch?v=0E9-UHcwgVA
+l1-complete-warmup | TUTORIAL | Breath, Voice and Body: the complete acting warm-up guide | https://www.youtube.com/watch?v=4nC8Hjc5i0Q
+l5-sag-best-worst | OFFICIAL_DESCRIPTION_NAMES_THE_SAG_AFTRA_CHANNEL | SAG-AFTRA Foundation: Casting Directors, the best and worst self-tapes | https://www.youtube.com/watch?v=fZd8BvoSDgE
+l5-sag-live-review | SAG_AFTRA_FOUNDATION_ROBIN_WILLIAMS_CENTER | SAG-AFTRA Foundation: 7 takeaways from a live self-tape review | https://www.youtube.com/watch?v=V4klVLaNIA0
+l5-casting-worst-tapes | CASTING_DIRECTOR | A casting director (Daryl Eisenberg) on the best and worst self-tapes she's seen | https://www.youtube.com/watch?v=GupKCLHbuTU
+lfts | HUB | Lfts | https://www.youtube.com/channel/UCErSSa3CaP_GJxmFpdjG9Jw
+studiobinder_academy | HUB | Studiobinder Academy | https://www.youtube.com/@studiobinderacademy
+d4darious | HUB | D4Darious | https://www.youtube.com/user/D4Darious
+d4darious_id | HUB | D4Darious Id | https://www.youtube.com/channel/UCYaIdC5pbkpECxXLjf0Lzaw
+l0-studiobinder-youtube-channel | HUB | StudioBinder YouTube channel (browse the playlists) | https://www.youtube.com/@studiobinder
+l0-studiobinder-online-film-sch | HUB | StudioBinder Online Film School | https://www.studiobinder.com/online-film-school/
+l0-studiobinder-free-ebook-libr | HUB | StudioBinder free ebook library | https://www.studiobinder.com/blog/e-books/library/
+l0-studiobinder-blog | HUB | StudioBinder blog | https://www.studiobinder.com/blog/
+l0-studiobinder-free-screenplay | HUB | StudioBinder free screenplay library | https://www.studiobinder.com/tag/free-screenplays/
+l0-rogerebert-com-reviews-and-t | HUB | RogerEbert.com: reviews and the Great Movies essays | https://www.rogerebert.com
+l0-no-film-school-practical-fil | HUB | No Film School: practical filmmaking articles and interviews | https://nofilmschool.com
+l0-indiewire-craft-interviews-a | HUB | IndieWire: craft interviews and filmmaker conversations | https://www.indiewire.com
+l0-sight-and-sound-bfi | HUB | Sight and Sound (BFI) | https://www.bfi.org.uk/sight-and-sound
+l0-film-comment | HUB | Film Comment | https://www.filmcomment.com
+l0-little-white-lies | HUB | Little White Lies | https://lwlies.com
+l0-senses-of-cinema | HUB | Senses of Cinema | https://www.sensesofcinema.com
+l0-the-criterion-collection-fre | HUB | The Criterion Collection: free essays | https://www.criterion.com/current
+l0-background-what-an-actor-pre | READ | Background: what An Actor Prepares is | https://en.wikipedia.org/wiki/An_Actor_Prepares
+l0-background-konstantin-stanis | READ | Background: Konstantin Stanislavski | https://en.wikipedia.org/wiki/Konstantin_Stanislavski
+l2-background-sanford-meisner | READ | Background: Sanford Meisner | https://en.wikipedia.org/wiki/Sanford_Meisner
+l5-bafta-guru-regina-king-on-ac | WATCH | BAFTA Guru: Regina King on acting and directing | https://www.youtube.com/@BAFTAGuru
+l5-backstage-industry-articles | HUB | Backstage: industry articles and casting | https://www.backstage.com
+l5-filmfreeway-see-festivals-an | HUB | FilmFreeway: see festivals and shorts looking for casts | https://filmfreeway.com

@@ -1,0 +1,15 @@
+Shot size :: How much of the body fits in the frame, from extreme wide to extreme close-up. It decides which parts of your acting can be seen.
+Wide shot :: A frame that shows the whole body and the place around it. The body, the distance and the movement do the talking.
+Medium shot :: A frame that cuts at about the waist. Hands, shoulders and head all read, and small gestures are visible.
+Close-up :: A frame that holds the face. Eyes, breath, jaw and brow carry the beat, and thought is the main tool.
+Master shot :: A wide frame that plays the whole scene, usually filmed first. The closer frames that follow are the coverage.
+Coverage :: The extra frames filmed after the master, such as singles, over-the-shoulders and inserts, which give the editor choices.
+Single :: A frame that shows one person. A clean single has nobody else in the picture, and a dirty single includes a sliver of the other actor.
+Over-the-shoulder (OTS) :: A frame past one actor's shoulder and head, onto the face of the other. It shows the speaker while keeping the listener close.
+Eyeline :: The direction in which a character looks. In a single, it is a point beside the lens that stands for the partner's eyes.
+180-degree line :: An imaginary line through two characters. The camera stays on one side of it so that left and right stay the same across cuts.
+Screen direction :: The way people and objects move across the frame. A cut should keep it consistent, so that a person leaving right enters the next shot from the left.
+Continuity :: Making separate takes match so that they cut together as one: props, hands, wardrobe, timing, energy and eyeline.
+Mark :: A piece of tape on the floor that shows where to stand or stop. It lets the camera team set focus and keeps the frame composed.
+Cheating :: A small adjustment of your position or angle for the camera, such as turning a few degrees, that is invisible to the audience.
+Looking room :: The space in front of a face in the direction it looks. Operators leave it so that a person does not seem trapped against the edge of the frame.

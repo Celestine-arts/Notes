@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="800" height="360" rx="18" fill="#101622"/>
+  <rect x="16" y="16" width="768" height="328" rx="14" fill="#182235" stroke="#2d3c57" stroke-width="1.5"/>
+  <text x="40" y="54" fill="#eef2f9" font-size="22" font-weight="700">Playable Scene Engine</text>
+  <text x="40" y="78" fill="#98a9c4" font-size="13">Never play a feeling directly — play a concrete want against an obstacle</text>
+  
+  <rect x="44" y="132" width="150" height="106" rx="12" fill="#101622" stroke="#6ea8fe" stroke-width="2"/>
+  <text x="119" y="168" text-anchor="middle" fill="#6ea8fe" font-size="15" font-weight="700">1. WANT</text>
+  <text x="119" y="194" text-anchor="middle" fill="#eef2f9" font-size="12">What you need</text>
+  <text x="119" y="212" text-anchor="middle" fill="#98a9c4" font-size="11">from them now</text>
+
+  <text x="216" y="191" text-anchor="middle" fill="#f4b942" font-size="24">→</text>
+
+  <rect x="238" y="132" width="150" height="106" rx="12" fill="#101622" stroke="#f07167" stroke-width="2"/>
+  <text x="313" y="168" text-anchor="middle" fill="#f07167" font-size="15" font-weight="700">2. OBSTACLE</text>
+  <text x="313" y="194" text-anchor="middle" fill="#eef2f9" font-size="12">What stops you</text>
+  <text x="313" y="212" text-anchor="middle" fill="#98a9c4" font-size="11">getting it easily</text>
+
+  <text x="410" y="191" text-anchor="middle" fill="#f4b942" font-size="24">→</text>
+
+  <rect x="432" y="132" width="150" height="106" rx="12" fill="#101622" stroke="#4cc9a7" stroke-width="2"/>
+  <text x="507" y="168" text-anchor="middle" fill="#4cc9a7" font-size="15" font-weight="700">3. TACTIC</text>
+  <text x="507" y="194" text-anchor="middle" fill="#eef2f9" font-size="12">A playable verb</text>
+  <text x="507" y="212" text-anchor="middle" fill="#98a9c4" font-size="11">tease · warn · plead</text>
+
+  <text x="604" y="191" text-anchor="middle" fill="#f4b942" font-size="24">→</text>
+
+  <rect x="626" y="132" width="130" height="106" rx="12" fill="#101622" stroke="#f4b942" stroke-width="2"/>
+  <text x="691" y="168" text-anchor="middle" fill="#f4b942" font-size="15" font-weight="700">4. TURN</text>
+  <text x="691" y="194" text-anchor="middle" fill="#eef2f9" font-size="12">Shift tactic when</text>
+  <text x="691" y="212" text-anchor="middle" fill="#98a9c4" font-size="11">the first fails</text>
+
+  <path d="M691 244 C691 292, 119 292, 119 244" fill="none" stroke="#98a9c4" stroke-width="2" stroke-dasharray="6,5"/>
+  <text x="400" y="294" text-anchor="middle" fill="#98a9c4" font-size="12">Listen to the partner's reaction — adjust on the next beat</text>
+
+</svg>

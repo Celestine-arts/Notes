@@ -1,0 +1,14 @@
+Logline :: A one-sentence summary of a film: who wants what, and what stands in the way.
+Small film rule :: One location, two characters, two to three minutes, one want and one turning point, with props you already own.
+Location scouting :: Visiting and testing possible places for light, sound, space, safety and permission before choosing one.
+Tech scout :: A more detailed visit with the key crew to plan where the camera, light and people will go.
+Shot list :: A plan of every camera set-up, with its size, what happens and how long it will take.
+Coverage :: Filming a scene from enough angles, such as a master, mediums, close-ups and inserts, that the editor has choices.
+Master :: A wide shot that holds a whole scene from start to finish, shot first to fix the blocking and light.
+Insert :: A close shot of an object, such as a hand on a form, that adds detail to the story.
+Key light :: The main light on the subject. A window is a good key. Fill softens shadows and back light separates the subject from the background.
+Room tone :: Thirty seconds of silence recorded on location, used by the editor to cover gaps in the sound.
+Call sheet :: A one-page plan for the shoot day: times, places, people, shots and contacts.
+Safety shot :: A wide shot that covers the whole scene in one take, filmed in case something else fails.
+Rough cut :: A first edit that tells the story in order, before any polish.
+Three-pass review :: Watching once for story, once with the sound off, and once with your eyes closed.

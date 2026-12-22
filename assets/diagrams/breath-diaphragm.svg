@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="800" height="360" rx="18" fill="#101622"/>
+  <rect x="16" y="16" width="768" height="328" rx="14" fill="#182235" stroke="#2d3c57" stroke-width="1.5"/>
+  <text x="40" y="54" fill="#eef2f9" font-size="22" font-weight="700">Diaphragmatic Breath &amp; Vocal Release</text>
+  <text x="40" y="78" fill="#98a9c4" font-size="13">Low, quiet expansion supports truthful speech without squeezing the throat</text>
+  
+  <rect x="44" y="108" width="210" height="190" rx="12" fill="#101622" stroke="#f07167" stroke-width="2"/>
+  <text x="149" y="138" text-anchor="middle" fill="#f07167" font-size="14" font-weight="700">Shallow (Clenched)</text>
+  <circle cx="149" cy="176" r="22" fill="none" stroke="#98a9c4" stroke-width="2"/>
+  <path d="M112 212 L186 212 L176 266 L122 266 Z" fill="#2c2230" stroke="#f07167" stroke-width="2"/>
+  <path d="M149 204 L149 188 M142 195 L149 188 L156 195" stroke="#f07167" stroke-width="2.5" fill="none"/>
+  <text x="149" y="286" text-anchor="middle" fill="#98a9c4" font-size="12">Shoulders rise · tight jaw</text>
+
+  <rect x="295" y="108" width="210" height="190" rx="12" fill="#101622" stroke="#4cc9a7" stroke-width="2"/>
+  <text x="400" y="138" text-anchor="middle" fill="#4cc9a7" font-size="14" font-weight="700">Deep (Supported)</text>
+  <circle cx="400" cy="176" r="22" fill="none" stroke="#98a9c4" stroke-width="2"/>
+  <path d="M362 212 L438 212 L448 268 L352 268 Z" fill="#183236" stroke="#4cc9a7" stroke-width="2"/>
+  <path d="M372 246 L358 246 M428 246 L442 246 M400 246 L400 262" stroke="#4cc9a7" stroke-width="2.5" fill="none"/>
+  <text x="400" y="286" text-anchor="middle" fill="#98a9c4" font-size="12">Lower ribs widen · easy throat</text>
+
+  <rect x="546" y="108" width="210" height="190" rx="12" fill="#101622" stroke="#6ea8fe" stroke-width="2"/>
+  <text x="651" y="138" text-anchor="middle" fill="#6ea8fe" font-size="14" font-weight="700">3-Step Reset</text>
+  <text x="566" y="176" fill="#eef2f9" font-size="13" font-weight="600">1. Exhale fully (4 sec)</text>
+  <text x="566" y="206" fill="#eef2f9" font-size="13" font-weight="600">2. Drop jaw, pause (1 sec)</text>
+  <text x="566" y="236" fill="#eef2f9" font-size="13" font-weight="600">3. Let breath fall in (3 sec)</text>
+  <text x="566" y="270" fill="#98a9c4" font-size="12">Never force air upward.</text>
+
+</svg>

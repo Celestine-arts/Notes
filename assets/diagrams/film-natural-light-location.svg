@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="800" height="360" rx="18" fill="#101622"/>
+  <rect x="16" y="16" width="768" height="328" rx="14" fill="#182235" stroke="#2d3c57" stroke-width="1.5"/>
+  <text x="40" y="54" fill="#eef2f9" font-size="22" font-weight="700">Visual Grammar: Real Location &amp; Natural Light</text>
+  <text x="40" y="78" fill="#98a9c4" font-size="13">Used in Rekava, Pather Panchali &amp; Death on a Full Moon Day</text>
+  
+  <rect x="48" y="112" width="218" height="186" rx="12" fill="#101622" stroke="#f4b942" stroke-width="2"/>
+  <text x="157" y="148" text-anchor="middle" fill="#f4b942" font-size="14" font-weight="700">Natural Key</text>
+  <text x="157" y="178" text-anchor="middle" fill="#eef2f9" font-size="13">Window, sky, or sun</text>
+  <text x="157" y="200" text-anchor="middle" fill="#98a9c4" font-size="12">No artificial gloss —</text>
+  <text x="157" y="218" text-anchor="middle" fill="#98a9c4" font-size="12">time of day sets the mood</text>
+
+  <rect x="291" y="112" width="218" height="186" rx="12" fill="#101622" stroke="#4cc9a7" stroke-width="2"/>
+  <text x="400" y="148" text-anchor="middle" fill="#4cc9a7" font-size="14" font-weight="700">Place as Character</text>
+  <text x="400" y="178" text-anchor="middle" fill="#eef2f9" font-size="13">Real dust, rain &amp; walls</text>
+  <text x="400" y="200" text-anchor="middle" fill="#98a9c4" font-size="12">Actors react to the real</text>
+  <text x="400" y="218" text-anchor="middle" fill="#98a9c4" font-size="12">environment around them</text>
+
+  <rect x="534" y="112" width="218" height="186" rx="12" fill="#101622" stroke="#6ea8fe" stroke-width="2"/>
+  <text x="643" y="148" text-anchor="middle" fill="#6ea8fe" font-size="14" font-weight="700">Quiet Restraint</text>
+  <text x="643" y="178" text-anchor="middle" fill="#eef2f9" font-size="13">Hold less, mean more</text>
+  <text x="643" y="200" text-anchor="middle" fill="#98a9c4" font-size="12">Slow pace invites the</text>
+  <text x="643" y="218" text-anchor="middle" fill="#98a9c4" font-size="12">viewer to sit with grief</text>
+
+</svg>

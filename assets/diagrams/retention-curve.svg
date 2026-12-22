@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="800" height="360" rx="18" fill="#101622"/>
+  <rect x="16" y="16" width="768" height="328" rx="14" fill="#182235" stroke="#2d3c57" stroke-width="1.5"/>
+  <text x="40" y="54" fill="#eef2f9" font-size="22" font-weight="700">Reel &amp; Audience Retention Curve</text>
+  <text x="40" y="78" fill="#98a9c4" font-size="13">Front-load your strongest emotional beat in the first 5 seconds</text>
+  
+  <line x1="80" y1="278" x2="730" y2="278" stroke="#2d3c57" stroke-width="2"/>
+  <line x1="80" y1="110" x2="80" y2="278" stroke="#2d3c57" stroke-width="2"/>
+  <text x="40" y="122" fill="#98a9c4" font-size="11">100%</text>
+  <text x="46" y="200" fill="#98a9c4" font-size="11">50%</text>
+  <text x="54" y="278" fill="#98a9c4" font-size="11">0%</text>
+  <text x="110" y="298" fill="#98a9c4" font-size="11">0s</text>
+  <text x="270" y="298" fill="#98a9c4" font-size="11">10s</text>
+  <text x="470" y="298" fill="#98a9c4" font-size="11">45s</text>
+  <text x="690" y="298" fill="#98a9c4" font-size="11">90s</text>
+  <path d="M80 120 Q150 215, 250 236 T720 264" fill="none" stroke="#f07167" stroke-width="3" stroke-dasharray="7,5"/>
+  <path d="M80 120 Q160 130, 260 146 T720 198" fill="none" stroke="#4cc9a7" stroke-width="3.5"/>
+  <text x="530" y="158" fill="#4cc9a7" font-size="13" font-weight="700">Starts on a turn (holds viewers)</text>
+  <text x="470" y="246" fill="#f07167" font-size="13" font-weight="700">Slow logo / montage intro (drop-off)</text>
+
+</svg>

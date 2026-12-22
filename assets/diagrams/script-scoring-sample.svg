@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="800" height="360" rx="18" fill="#101622"/>
+  <rect x="16" y="16" width="768" height="328" rx="14" fill="#182235" stroke="#2d3c57" stroke-width="1.5"/>
+  <text x="40" y="54" fill="#eef2f9" font-size="22" font-weight="700">Scoring a Script Page</text>
+  <text x="40" y="78" fill="#98a9c4" font-size="13">Mark beat slashes (/), playable action verbs, and one operative word per thought</text>
+  
+  <rect x="64" y="106" width="672" height="202" rx="10" fill="#101622" stroke="#2d3c57"/>
+  <text x="94" y="142" fill="#f4b942" font-size="13" font-weight="700">BEAT 1  [to reassure]</text>
+  <text x="94" y="168" fill="#eef2f9" font-size="15">"I only waited because the <tspan fill="#6ea8fe" font-weight="700" text-decoration="underline">train</tspan> was late."</text>
+  <line x1="94" y1="186" x2="700" y2="186" stroke="#f07167" stroke-width="2" stroke-dasharray="8,5"/>
+  <text x="625" y="180" fill="#f07167" font-size="11" font-weight="700">/ BEAT SHIFT</text>
+  <text x="94" y="218" fill="#4cc9a7" font-size="13" font-weight="700">BEAT 2  [to challenge]</text>
+  <text x="94" y="244" fill="#eef2f9" font-size="15">"You didn't have to <tspan fill="#6ea8fe" font-weight="700" text-decoration="underline">lie</tspan> to my face about it."</text>
+  <text x="94" y="286" fill="#98a9c4" font-size="12">Legend:   <tspan fill="#f07167">/ Slash</tspan> = new tactic   ·   <tspan fill="#4cc9a7">[Verb]</tspan> = what you do to them   ·   <tspan fill="#6ea8fe">Underline</tspan> = key pivot word</text>
+
+</svg>

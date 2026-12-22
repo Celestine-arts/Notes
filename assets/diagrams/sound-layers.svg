@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<rect width="720" height="260" rx="18" fill="#0b1220"/>
+<text x="36" y="38" font-family="system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#c084fc">4 LAYERS OF CINEMA SOUND</text>
+<rect x="44" y="64" width="632" height="34" rx="10" fill="rgba(56,189,248,0.28)" stroke="#38bdf8"/>
+<text x="64" y="86" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#e0f2fe">1. DIALOGUE (Cleanest, closest mic — always king)</text>
+<rect x="44" y="108" width="632" height="34" rx="10" fill="rgba(52,211,153,0.22)" stroke="#34d399"/>
+<text x="64" y="130" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#d1fae5">2. FOLEY &amp; SFX (Footsteps, cloth, breath, door clicks)</text>
+<rect x="44" y="152" width="632" height="34" rx="10" fill="rgba(251,191,36,0.20)" stroke="#fbbf24"/>
+<text x="64" y="174" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#fef3c7">3. ROOM TONE (30–60s quiet ambience to patch cuts)</text>
+<rect x="44" y="196" width="632" height="34" rx="10" fill="rgba(192,132,252,0.24)" stroke="#c084fc"/>
+<text x="64" y="218" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#f3e8ff">4. SCORE &amp; SILENCE (Leitmotif — pull out before the turn)</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310">
+<rect width="720" height="310" rx="18" fill="#0b1220"/>
+<text x="36" y="38" font-family="system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#fb7185">180-DEGREE RULE · KEEP EYELINES MATCHED</text>
+<line x1="90" y1="145" x2="630" y2="145" stroke="#fb7185" stroke-width="3" stroke-dasharray="10 7"/>
+<text x="360" y="132" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fda4af">LINE OF ACTION (AXIS)</text>
+<circle cx="190" cy="145" r="24" fill="#38bdf8"/><text x="190" y="150" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#0b1220">A</text>
+<circle cx="530" cy="145" r="24" fill="#fbbf24"/><text x="530" y="150" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#0b1220">B</text>
+<path d="M130 150 A230 120 0 0 0 590 150" fill="rgba(52,211,153,0.10)" stroke="#34d399" stroke-width="2"/>
+<rect x="245" y="218" width="54" height="30" rx="6" fill="#34d399"/><text x="272" y="238" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#052e16">CAM 1</text>
+<rect x="421" y="218" width="54" height="30" rx="6" fill="#34d399"/><text x="448" y="238" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#052e16">CAM 2</text>
+<text x="360" y="282" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6ee7b7">Stay on ONE side of the red line so Actor A looks right and Actor B looks left.</text>
+<text x="360" y="88" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#fda4af">DANGER ZONE (Crossing here flips eyelines unexpectedly)</text>
+</svg>

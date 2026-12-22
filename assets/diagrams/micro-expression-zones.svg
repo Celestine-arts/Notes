@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="800" height="360" rx="18" fill="#101622"/>
+  <rect x="16" y="16" width="768" height="328" rx="14" fill="#182235" stroke="#2d3c57" stroke-width="1.5"/>
+  <text x="40" y="54" fill="#eef2f9" font-size="22" font-weight="700">Four Camera-Safe Micro-Expression Zones</text>
+  <text x="40" y="78" fill="#98a9c4" font-size="13">On a close-up, a 2 mm muscle shift reads louder than a shout</text>
+  
+  <ellipse cx="400" cy="202" rx="84" ry="102" fill="#233148" stroke="#eef2f9" stroke-width="2"/>
+  <path d="M358 172 Q378 164 394 172" fill="none" stroke="#f4b942" stroke-width="3"/>
+  <path d="M406 172 Q422 164 442 172" fill="none" stroke="#f4b942" stroke-width="3"/>
+  <ellipse cx="376" cy="190" rx="10" ry="6" fill="#6ea8fe"/>
+  <ellipse cx="424" cy="190" rx="10" ry="6" fill="#6ea8fe"/>
+  <line x1="376" y1="246" x2="424" y2="246" stroke="#f07167" stroke-width="3"/>
+  <path d="M372 288 Q400 300 428 288" fill="none" stroke="#4cc9a7" stroke-width="3"/>
+
+  <line x1="255" y1="158" x2="355" y2="168" stroke="#f4b942" stroke-width="1.5"/>
+  <text x="56" y="154" fill="#f4b942" font-size="13" font-weight="700">1. Forehead / Inner Brow</text>
+  <text x="56" y="172" fill="#98a9c4" font-size="12">Calculation, doubt, or shock</text>
+
+  <line x1="255" y1="216" x2="365" y2="192" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="56" y="218" fill="#6ea8fe" font-size="13" font-weight="700">2. Upper Eyelid &amp; Blink</text>
+  <text x="56" y="236" fill="#98a9c4" font-size="12">Still gaze = power · blink = shift</text>
+
+  <line x1="432" y1="246" x2="545" y2="220" stroke="#f07167" stroke-width="1.5"/>
+  <text x="556" y="218" fill="#f07167" font-size="13" font-weight="700">3. Lips &amp; Jaw Hinge</text>
+  <text x="556" y="236" fill="#98a9c4" font-size="12">Suppressed anger or relief</text>
+
+  <line x1="428" y1="292" x2="545" y2="278" stroke="#4cc9a7" stroke-width="1.5"/>
+  <text x="556" y="276" fill="#4cc9a7" font-size="13" font-weight="700">4. Throat &amp; Breath</text>
+  <text x="556" y="294" fill="#98a9c4" font-size="12">Silent swallow sells fear</text>
+
+</svg>

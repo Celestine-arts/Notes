@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280">
+<rect width="720" height="280" rx="18" fill="#0b1220"/>
+<text x="36" y="38" font-family="system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#22d3ee">THREE-ACT STORY &amp; TENSION ARC</text>
+<line x1="56" y1="220" x2="664" y2="220" stroke="#334155" stroke-width="2"/>
+<path d="M56 210 Q180 198 220 172 T370 132 T490 156 T590 74 L664 195" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+<circle cx="145" cy="195" r="6" fill="#fde047"/><text x="145" y="242" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#fde68a">Inciting</text>
+<circle cx="370" cy="132" r="6" fill="#a78bfa"/><text x="370" y="116" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#ddd6fe">Midpoint</text>
+<circle cx="490" cy="156" r="6" fill="#fb7185"/><text x="490" y="182" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#fda4af">All Is Lost</text>
+<circle cx="590" cy="74" r="7" fill="#34d399"/><text x="590" y="58" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#6ee7b7">CLIMAX</text>
+<text x="135" y="264" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#94a3b8">ACT 1 (25%)</text>
+<text x="360" y="264" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#94a3b8">ACT 2 (50%)</text>
+<text x="585" y="264" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#94a3b8">ACT 3 (25%)</text>
+</svg>

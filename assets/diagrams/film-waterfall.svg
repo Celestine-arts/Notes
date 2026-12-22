@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 265">
+<rect width="720" height="265" rx="18" fill="#0b1220"/>
+<text x="36" y="38" font-family="system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#34d399">FILM RECOUPMENT WATERFALL · WHERE BOX OFFICE GOES</text>
+<rect x="48" y="72" width="140" height="120" rx="12" fill="rgba(56,189,248,0.25)" stroke="#38bdf8" stroke-width="2"/>
+<text x="118" y="118" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#e0f2fe">~45%</text>
+<text x="118" y="142" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#7dd3fc">Theaters</text>
+<text x="118" y="158" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">(Exhibitor split)</text>
+<text x="200" y="136" font-family="system-ui,sans-serif" font-size="20" fill="#64748b">→</text>
+<rect x="224" y="92" width="140" height="100" rx="12" fill="rgba(251,191,36,0.22)" stroke="#fbbf24" stroke-width="2"/>
+<text x="294" y="136" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#fef3c7">~25%</text>
+<text x="294" y="160" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#fde68a">P&amp;A / Marketing</text>
+<text x="376" y="136" font-family="system-ui,sans-serif" font-size="20" fill="#64748b">→</text>
+<rect x="400" y="112" width="132" height="80" rx="12" fill="rgba(192,132,252,0.22)" stroke="#c084fc" stroke-width="2"/>
+<text x="466" y="148" text-anchor="middle" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#f3e8ff">~18%</text>
+<text x="466" y="170" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#e9d5ff">Investors</text>
+<text x="544" y="136" font-family="system-ui,sans-serif" font-size="20" fill="#64748b">→</text>
+<rect x="568" y="128" width="104" height="64" rx="12" fill="rgba(52,211,153,0.26)" stroke="#34d399" stroke-width="2"/>
+<text x="620" y="158" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="700" fill="#d1fae5">~12%</text>
+<text x="620" y="178" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#6ee7b7">Backend</text>
+<text x="360" y="232" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">Rule of thumb: big studio movies often need ~2.5× production budget worldwide to break even.</text>
+</svg>

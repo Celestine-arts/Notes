@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="800" height="360" rx="18" fill="#101622"/>
+  <rect x="16" y="16" width="768" height="328" rx="14" fill="#182235" stroke="#2d3c57" stroke-width="1.5"/>
+  <text x="40" y="54" fill="#eef2f9" font-size="22" font-weight="700">Visual Grammar: Vertical Class &amp; Power Staging</text>
+  <text x="40" y="78" fill="#98a9c4" font-size="13">Used in Parasite and The Godfather — height, stairs, and sightlines show status</text>
+  
+  <rect x="60" y="106" width="680" height="58" rx="8" fill="#1e3148" stroke="#4cc9a7" stroke-width="2"/>
+  <text x="84" y="134" fill="#4cc9a7" font-size="14" font-weight="700">HIGH LEVEL — Wealth / Control / Wide Open Glass</text>
+  <text x="84" y="154" fill="#98a9c4" font-size="12">Clean camera glides · sunlight · characters look down or relax</text>
+
+  <rect x="110" y="178" width="580" height="54" rx="8" fill="#1d283c" stroke="#f4b942" stroke-width="2"/>
+  <text x="134" y="204" fill="#f4b942" font-size="14" font-weight="700">THRESHOLD — Stairs, Doorways &amp; Masks</text>
+  <text x="134" y="222" fill="#98a9c4" font-size="12">Characters perform competence when crossing between worlds</text>
+
+  <rect x="160" y="246" width="480" height="58" rx="8" fill="#2a1e2a" stroke="#f07167" stroke-width="2"/>
+  <text x="184" y="274" fill="#f07167" font-size="14" font-weight="700">LOW LEVEL — Basement / Compression / Hidden Truth</text>
+  <text x="184" y="294" fill="#98a9c4" font-size="12">Tighter frames · overhead pipes · shadows squeeze the actor</text>
+
+</svg>

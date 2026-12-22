@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="800" height="360" rx="18" fill="#101622"/>
+  <rect x="16" y="16" width="768" height="328" rx="14" fill="#182235" stroke="#2d3c57" stroke-width="1.5"/>
+  <text x="40" y="54" fill="#eef2f9" font-size="22" font-weight="700">The Subtext Iceberg</text>
+  <text x="40" y="78" fill="#98a9c4" font-size="13">What is spoken sits on the surface — the scene lives underneath</text>
+  
+  <line x1="50" y1="182" x2="750" y2="182" stroke="#6ea8fe" stroke-width="2.5" stroke-dasharray="10,6"/>
+  <text x="68" y="172" fill="#6ea8fe" font-size="12" font-weight="700">SURFACE LINE (AUDIBLE)</text>
+  <polygon points="400,112 490,182 310,182" fill="#233b5d" stroke="#6ea8fe" stroke-width="2"/>
+  <text x="400" y="166" text-anchor="middle" fill="#eef2f9" font-size="13" font-weight="700">"Did you sleep well?"</text>
+
+  <polygon points="310,182 490,182 595,296 205,296" fill="#132238" stroke="#f4b942" stroke-width="2"/>
+  <text x="400" y="220" text-anchor="middle" fill="#f4b942" font-size="14" font-weight="700">HIDDEN ACTION &amp; NEED</text>
+  <text x="400" y="246" text-anchor="middle" fill="#eef2f9" font-size="13">"I know you stayed out late."</text>
+  <text x="400" y="268" text-anchor="middle" fill="#98a9c4" font-size="12">Fear of losing control · testing honesty · deciding whether to stay</text>
+
+</svg>

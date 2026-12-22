@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="800" height="360" rx="18" fill="#101622"/>
+  <rect x="16" y="16" width="768" height="328" rx="14" fill="#182235" stroke="#2d3c57" stroke-width="1.5"/>
+  <text x="40" y="54" fill="#eef2f9" font-size="22" font-weight="700">Visual Grammar: Score Pressure vs. Silence Drop</text>
+  <text x="40" y="78" fill="#98a9c4" font-size="13">Used in Oppenheimer and Whiplash — pulling audio out hits harder than volume</text>
+  
+  <line x1="72" y1="268" x2="732" y2="268" stroke="#2d3c57" stroke-width="2"/>
+  <path d="M72 246 L170 218 L280 180 L390 144 L480 120 L482 262 L610 262 L612 132 L728 112" fill="none" stroke="#6ea8fe" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="484" y="114" width="124" height="148" fill="#1b1424" opacity="0.82"/>
+  <text x="546" y="178" text-anchor="middle" fill="#f07167" font-size="14" font-weight="700">SILENCE GAP</text>
+  <text x="546" y="198" text-anchor="middle" fill="#98a9c4" font-size="11">Breath &amp; eyes take over</text>
+  <text x="275" y="142" fill="#f4b942" font-size="13" font-weight="700">Relentless build (score + tempo)</text>
+  <text x="670" y="104" text-anchor="middle" fill="#4cc9a7" font-size="12" font-weight="700">Impact!</text>
+  <text x="400" y="294" text-anchor="middle" fill="#98a9c4" font-size="12">Small acting + dense score → drop everything → the audience leans in</text>
+
+</svg>
